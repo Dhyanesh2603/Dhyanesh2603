@@ -51,7 +51,7 @@
 <table>
   <tr>
     <th width="34%">⚡ <a href="https://github.com/Dhyanesh2603/Praxis">Praxis</a></th>
-    <th width="33%">🌐 <a href="https://github.com/Dhyanesh2603/web-and-blog">web-and-blog</a></th>
+    <th width="33%">🌐 <a href="https://github.com/Dhyanesh2603/web-and-blogs">web-and-blogs</a></th>
     <th width="33%">📱 <a href="https://github.com/Dhyanesh2603/flutter-apps">flutter-apps</a></th>
   </tr>
   <tr>
@@ -65,9 +65,9 @@
     </td>
     <td valign="top">
       <sub>Web publications, blogs &amp; showcase sites:</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/web-and-blog/tree/main/ggblog"><b>GGBlog</b></a> <i>(React + TS web novel reader)</i><br />
-      • <a href="https://github.com/Dhyanesh2603/web-and-blog/tree/main/personal-blog"><b>Personal Editorial Blog</b></a> <i>(HTML/CSS/JS)</i><br />
-      • <a href="https://github.com/Dhyanesh2603/web-and-blog/tree/main/thewatercrew"><b>The Water Crew</b></a> <i>(VIT research lab site)</i>
+      • <a href="https://github.com/Dhyanesh2603/web-and-blogs/tree/main/ggblog"><b>GGBlog</b></a> <i>(React + TS web novel reader)</i><br />
+      • <a href="https://github.com/Dhyanesh2603/web-and-blogs/tree/main/personal-blog"><b>Personal Editorial Blog</b></a> <i>(HTML/CSS/JS)</i><br />
+      • <a href="https://github.com/Dhyanesh2603/web-and-blogs/tree/main/thewatercrew"><b>The Water Crew</b></a> <i>(VIT research lab site)</i>
     </td>
     <td valign="top">
       <sub>Flutter &amp; Dart mobile/web prototypes:</sub><br /><br />
