@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="#flagship-systems">Featured Systems</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#engineering-domains">Domain Architecture</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#collections">Engineering Collections</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#stack">Technical Stack</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#contact">Contact</a>
 </p>
@@ -25,65 +25,55 @@
   <tr>
     <td width="50%">
       <a href="https://github.com/Dhyanesh2603/Nous"><img src="./assets/v2/nous.svg" width="100%" alt="Nous — Software Architecture Intelligence Platform" /></a>
-      <p align="center"><sub>Enterprise static codebase analysis, dependency graph extraction & architecture intelligence.</sub></p>
+      <p align="center"><sub>Static codebase analysis, polyglot AST dependency graphs &amp; Graph-RAG architecture intelligence.</sub></p>
     </td>
     <td width="50%">
       <a href="https://github.com/Dhyanesh2603/Vaultix"><img src="./assets/v2/vaultix.svg" width="100%" alt="Vaultix — Secure Cloud Storage Platform" /></a>
-      <p align="center"><sub>High-performance cloud storage with content-addressed deduplication and in-browser editors.</sub></p>
+      <p align="center"><sub>Cloud storage platform with SHA-256 content-addressed deduplication, version rollback &amp; in-browser editors.</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/Dhyanesh2603/MyOs"><img src="./assets/v2/flowos.svg" width="100%" alt="FlowOS — Web Desktop Operating System" /></a>
-      <p align="center"><sub>Hardware-accelerated web OS with window virtualization, Web Audio API & IndexedDB storage.</sub></p>
+      <a href="https://github.com/Dhyanesh2603/MyOs"><img src="./assets/v2/flowos.svg" width="100%" alt="Onyx OS — Web Desktop Operating System" /></a>
+      <p align="center"><sub>Hardware-accelerated web desktop OS with 120 FPS window compositor, Web Audio synth &amp; IndexedDB VFS.</sub></p>
     </td>
     <td width="50%">
       <a href="https://github.com/Dhyanesh2603/MockForge"><img src="./assets/v2/mockforge.svg" width="100%" alt="MockForge — AI Interview Engineering Platform" /></a>
-      <p align="center"><sub>Enterprise AI technical interview simulation, compiler sandbox & real-time multiplayer coding arena.</sub></p>
+      <p align="center"><sub>AI technical interview simulator, multi-language code sandbox &amp; real-time 1v1 multiplayer coding arena.</sub></p>
     </td>
   </tr>
 </table>
 
 <picture><img src="./assets/v2/line.svg" width="100%" alt="" /></picture>
 
-<h3 id="engineering-domains">Systems &amp; Engineering Ecosystem</h3>
+<h3 id="collections">Curated Project Collections</h3>
 
 <table>
   <tr>
-    <th width="33%">⚡ Code Intelligence &amp; DevTools</th>
-    <th width="33%">🛡️ Distributed Systems &amp; Concurrency</th>
-    <th width="33%">📱 Offline-First &amp; Deep Tech</th>
+    <th width="34%">⚡ <a href="https://github.com/Dhyanesh2603/Praxis">Praxis</a></th>
+    <th width="33%">🌐 <a href="https://github.com/Dhyanesh2603/web-and-blog">web-and-blog</a></th>
+    <th width="33%">📱 <a href="https://github.com/Dhyanesh2603/flutter-apps">flutter-apps</a></th>
   </tr>
   <tr>
     <td valign="top">
-      • <a href="https://github.com/Dhyanesh2603/Codemap"><b>Codemap</b></a> <i>(Python)</i><br />
-      <sub>Codebase intelligence, AST drift detection and change blast-radius analysis.</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/culprit"><b>culprit</b></a> <i>(TypeScript)</i><br />
-      <sub>Production incident attribution correlating errors directly to git commits.</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/change-detector"><b>change-detector</b></a> <i>(Python)</i><br />
-      <sub>Automated visual regression and website change monitoring platform.</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/ggblog"><b>ggblog</b></a> <i>(TypeScript + React)</i><br />
-      <sub>Modern web novel and technical reader platform with writer studio.</sub>
+      <sub>Backend, distributed systems &amp; developer tooling sprints:</sub><br /><br />
+      • <a href="https://github.com/Dhyanesh2603/Praxis/tree/main/campus-sensor-engine"><b>Campus Sensor Engine</b></a> <i>(FastAPI + Redis)</i><br />
+      • <a href="https://github.com/Dhyanesh2603/Praxis/tree/main/the-last-seat"><b>TheLastSeat</b></a> <i>(High-concurrency ticketing)</i><br />
+      • <a href="https://github.com/Dhyanesh2603/Praxis/tree/main/change-detector"><b>Change Detector</b></a> <i>(Playwright visual diffing)</i><br />
+      • <a href="https://github.com/Dhyanesh2603/Praxis/tree/main/culprit"><b>Culprit</b></a> <i>(Incident-to-commit attribution)</i><br />
+      • <a href="https://github.com/Dhyanesh2603/Praxis/tree/main/proxy-proof"><b>ProxyProof</b></a> <i>(BLE attendance verification)</i>
     </td>
     <td valign="top">
-      • <a href="https://github.com/Dhyanesh2603/TheLastSeat"><b>TheLastSeat</b></a> <i>(Python)</i><br />
-      <sub>High-concurrency ticket engine mathematically guaranteeing zero double-bookings.</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/campus-sensor-engine"><b>campus-sensor-engine</b></a> <i>(Python)</i><br />
-      <sub>GDG Staff-level IoT environmental and telemetry sensor stream processing engine.</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/ProxyProof"><b>ProxyProof</b></a> <i>(Python + Android)</i><br />
-      <sub>Anti-proxy attendance system with geofenced mobile cryptographic telemetry.</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/worklogix"><b>worklogix</b></a> <i>(Python)</i><br />
-      <sub>Enterprise workstation activity telemetry and automated timesheet tracker.</sub>
+      <sub>Web publications, blogs &amp; showcase sites:</sub><br /><br />
+      • <a href="https://github.com/Dhyanesh2603/web-and-blog/tree/main/ggblog"><b>GGBlog</b></a> <i>(React + TS web novel reader)</i><br />
+      • <a href="https://github.com/Dhyanesh2603/web-and-blog/tree/main/personal-blog"><b>Personal Editorial Blog</b></a> <i>(HTML/CSS/JS)</i><br />
+      • <a href="https://github.com/Dhyanesh2603/web-and-blog/tree/main/thewatercrew"><b>The Water Crew</b></a> <i>(VIT research lab site)</i>
     </td>
     <td valign="top">
-      • <a href="https://github.com/Dhyanesh2603/Idem"><b>Idem</b></a> <i>(Dart + Flutter)</i><br />
-      <sub>Offline-first deterministic workstation with local SQLite WAL and FIFO queue sync.</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/Arete"><b>Arete</b></a> <i>(Dart + Flutter)</i><br />
-      <sub>Modular engineering productivity workspace built for technical execution.</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/thewatercrew"><b>thewatercrew</b></a> <i>(TypeScript)</i><br />
-      <sub>Marine hydrodynamics and environmental remediation with VIT research labs.</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/JustDeal"><b>JustDeal</b></a> <i>(Python + ML)</i><br />
-      <sub>AI real estate valuation and rental yield investment analytics engine.</sub>
+      <sub>Flutter &amp; Dart mobile/web prototypes:</sub><br /><br />
+      • <a href="https://github.com/Dhyanesh2603/flutter-apps/tree/main/idem"><b>Idem</b></a> <i>(Offline-first SQLite workstation)</i><br />
+      • <a href="https://github.com/Dhyanesh2603/flutter-apps/tree/main/finders-keepers"><b>Finders Keepers</b></a> <i>(Campus lost &amp; found)</i><br />
+      • <a href="https://github.com/Dhyanesh2603/flutter-apps/tree/main/arete"><b>Arete</b></a> <i>(Modular workspace prototype)</i>
     </td>
   </tr>
 </table>
