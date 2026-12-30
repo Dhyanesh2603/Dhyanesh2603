@@ -1,90 +1,67 @@
-# Dhyanesh S
+<h1 align="center">Dhyanesh S</h1>
 
-**Full-stack developer**  
-Backend systems · Developer tools · Applied AI
+<p align="center"><strong>Full-stack developer · Backend systems · Developer tools</strong></p>
 
-Computer Science student at VIT Vellore. I build software across the stack, with a focus on backend services, storage, and tools that make complex systems easier to understand.
-
-[Portfolio](https://github.com/Dhyanesh2603/portfolio) · [LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/) · [Email](mailto:dhyanesh263@gmail.com)
+<p align="center">
+<a href="https://github.com/Dhyanesh2603/portfolio">Portfolio</a> ·
+<a href="https://www.linkedin.com/in/dhyanesh-s-6a42b3411/">LinkedIn</a> ·
+<a href="mailto:dhyanesh263@gmail.com">Email</a>
+</p>
 
 ---
 
-## About me
+## Tech stack
 
-I’m interested in how software behaves after the happy path. A request might arrive twice, a worker might restart, or a user might need an older version of a file. I like designing the API, persistence layer and interface together so those cases have a clear outcome.
+### Languages
 
-I work with MAA Business Solutions on internal data-processing pipelines and workflow automation. I’m interested in making recurring processes easier to run, inspect and maintain.
+<p>
+<img src="https://skillicons.dev/icons?i=python,ts,js,rust,sql&theme=dark" alt="Python, TypeScript, JavaScript, Rust, SQL">
+</p>
 
-My personal work includes a Rust storage engine, a local-first code analysis platform, a file storage service and real-time coding tools. I also build interfaces that expose the state of these systems, from graph exploration to browser-based editors.
+### Frontend
 
-## Technical skills
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,html,css&theme=dark" alt="React, Next.js, Tailwind CSS, Flutter, HTML, CSS">
+</p>
 
-| Area | Technologies |
-| --- | --- |
-| Programming languages | Python · TypeScript · JavaScript · Rust · SQL |
-| Frontend | React · Next.js · Tailwind CSS · Flutter |
-| Backend | FastAPI · Node.js · Express · Socket.IO |
-| Databases | PostgreSQL · SQLite · Redis |
-| Data access | SQLAlchemy |
-| Analysis tools | Tree-sitter · NetworkX |
-| Development | Git · Docker · Docker Compose · Linux |
-| Deployment | Vercel |
+### Backend & data
 
-## Backend & systems
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,redis,sqlite&theme=dark" alt="FastAPI, Node.js, Express, PostgreSQL, Redis, SQLite">
+</p>
 
-### Storage and persistence
+### Tools & deployment
 
-I’m working with immutable records, content-addressed storage and version history. I pay attention to the difference between a write being accepted and the data being recoverable after a restart. I also consider when stored content can safely be removed and how a reader can access an earlier version.
+<p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vercel,vscode&theme=dark" alt="Docker, Git, GitHub, Linux, Vercel, VS Code">
+</p>
 
-### APIs and real-time services
-
-I build HTTP APIs with explicit request and response contracts. For interactive applications, I use socket connections to exchange updates while keeping durable application state separate from the connection itself. Reconnects, duplicate requests and concurrent updates are cases I want to make observable and testable.
-
-### Source analysis
-
-I use syntax trees and dependency graphs to explore relationships across a codebase. These models can help identify the files affected by a change. I’m also interested in where static analysis loses information, particularly around dynamic behavior.
+---
 
 ## Selected repositories
 
-| Repository | What you’ll find |
-| --- | --- |
-| [Axiom](https://github.com/Dhyanesh2603/axiom) | Rust storage engine with immutable assertions, causal links and composable views. |
-| [Nous](https://github.com/Dhyanesh2603/Nous) | Local-first source analysis with parsing, dependency graphs and an interactive interface. |
-| [Vaultix](https://github.com/Dhyanesh2603/Vaultix) | FastAPI file storage with SHA-256 deduplication, version history and sharing. |
-| [MockForge](https://github.com/Dhyanesh2603/MockForge) | Technical interview and coding platform with a real-time multiplayer arena. |
-| [MyOs](https://github.com/Dhyanesh2603/MyOs) | Operating-system experiments and a browser desktop environment. |
-| [Algora](https://github.com/Dhyanesh2603/algora) | Algorithm visualization with deterministic execution traces and interactive rendering. |
-| [WorkLogix](https://github.com/Dhyanesh2603/worklogix) | Desktop activity tracking and a web portal for timesheet management. |
-
-## Frontend development
-
-I use React and TypeScript to build interfaces around APIs and live state. I care about loading, empty and error states, keyboard access, and keeping the data model understandable as a view grows.
-
-For visualization-heavy work, I separate the data or execution trace from its rendering. That lets a graph, editor or playback control reuse the same underlying state and makes it easier to inspect unexpected behavior.
-
-## Tools I use
-
-| Task | Tools |
-| --- | --- |
-| Build and inspect APIs | FastAPI · Node.js · HTTP clients |
-| Model and query data | PostgreSQL · SQLite · SQLAlchemy |
-| Run local services | Docker Compose |
-| Explore source structure | Tree-sitter · NetworkX |
-| Build interfaces | React · TypeScript · Tailwind CSS |
-| Review changes | Git · GitHub |
-
-## GitHub activity
-
-<img width="100%" src="assets/orbit/activity.svg" alt="Public GitHub activity over 26 weeks">
-
-<img width="100%" src="assets/orbit/languages.svg" alt="Language distribution across public repositories">
-
-<sub>Snapshot from 30 December 2026. Language share is based on bytes in public, non-fork repositories. [Chart script](scripts/dashboard.py)</sub>
+| Repository | Focus | Stack |
+| :--- | :--- | :--- |
+| [Axiom](https://github.com/Dhyanesh2603/axiom) | Storage engine | ![Rust](https://img.shields.io/badge/Rust-333333?style=flat-square&logo=rust&logoColor=white) |
+| [Nous](https://github.com/Dhyanesh2603/Nous) | Code analysis | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![React](https://img.shields.io/badge/React-222222?style=flat-square&logo=react&logoColor=61DAFB) |
+| [Vaultix](https://github.com/Dhyanesh2603/Vaultix) | File storage | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) |
+| [MockForge](https://github.com/Dhyanesh2603/MockForge) | Real-time coding | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| [MyOs](https://github.com/Dhyanesh2603/MyOs) | OS experiments | ![Rust](https://img.shields.io/badge/Rust-333333?style=flat-square&logo=rust&logoColor=white) ![React](https://img.shields.io/badge/React-222222?style=flat-square&logo=react&logoColor=61DAFB) |
+| [Algora](https://github.com/Dhyanesh2603/algora) | Algorithm visualization | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-333333?style=flat-square&logo=threedotjs&logoColor=white) |
 
 ---
 
-## Connect
+## GitHub activity
 
-I’m interested in software engineering internships and collaborations involving backend systems, developer tools and full-stack applications.
+<img width="100%" src="assets/orbit/activity.svg" alt="Public GitHub contributions over 26 weeks">
 
-[Email](mailto:dhyanesh263@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/) · [All repositories](https://github.com/Dhyanesh2603?tab=repositories)
+<img width="100%" src="assets/orbit/languages.svg" alt="Public repository language distribution">
+
+<sub>Snapshot · 30 December 2026</sub>
+
+---
+
+<p align="center">
+<a href="https://www.linkedin.com/in/dhyanesh-s-6a42b3411/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:dhyanesh263@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
