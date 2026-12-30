@@ -1,48 +1,77 @@
 # Dhyanesh S
 
-**Full-stack developer · Backend systems · Developer tools**
+**Full-stack developer**  
+Backend systems · Developer tools · Applied AI
 
-Computer Science student at VIT Vellore. I build across the stack, from database and API design to the interfaces people use to explore and operate a system.
+Computer Science student at VIT Vellore. I build software across the stack, with a focus on backend services, storage, and tools that make complex systems easier to understand.
 
 [Portfolio](https://github.com/Dhyanesh2603/portfolio) · [LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/) · [Email](mailto:dhyanesh263@gmail.com)
 
 ---
 
+## About me
+
+I’m interested in how software behaves after the happy path. A request might arrive twice, a worker might restart, or a user might need an older version of a file. I like designing the API, persistence layer and interface together so those cases have a clear outcome.
+
+I work with MAA Business Solutions on internal data-processing pipelines and workflow automation. I’m interested in making recurring processes easier to run, inspect and maintain.
+
+My personal work includes a Rust storage engine, a local-first code analysis platform, a file storage service and real-time coding tools. I also build interfaces that expose the state of these systems, from graph exploration to browser-based editors.
+
 ## Technical skills
 
 | Area | Technologies |
 | --- | --- |
-| Languages | Python · TypeScript · JavaScript · Rust · SQL |
+| Programming languages | Python · TypeScript · JavaScript · Rust · SQL |
 | Frontend | React · Next.js · Tailwind CSS · Flutter |
 | Backend | FastAPI · Node.js · Express · Socket.IO |
-| Databases & caching | PostgreSQL · SQLite · Redis · SQLAlchemy |
-| Systems & tooling | Docker · Git · Linux · Tree-sitter · NetworkX |
-| Deployment | Vercel · Docker Compose |
+| Databases | PostgreSQL · SQLite · Redis |
+| Data access | SQLAlchemy |
+| Analysis tools | Tree-sitter · NetworkX |
+| Development | Git · Docker · Docker Compose · Linux |
+| Deployment | Vercel |
 
-## About me
+## Backend & systems
 
-I enjoy building applications where the frontend and backend need to agree on what happened. That includes designing API contracts, keeping stored data consistent, and making complex technical information easy to navigate.
+### Storage and persistence
 
-My recent work spans a Rust storage engine, a content-addressed file service, source-code dependency analysis and real-time coding experiences. I’m also interested in applied AI and workflow automation, especially where reliable data processing matters.
+I’m working with immutable records, content-addressed storage and version history. I pay attention to the difference between a write being accepted and the data being recoverable after a restart. I also consider when stored content can safely be removed and how a reader can access an earlier version.
 
-I work with MAA Business Solutions on internal data-processing pipelines and workflow automation. That experience has made me pay closer attention to maintainability, repeatable runs and the people who rely on a tool every day.
+### APIs and real-time services
 
-## What I’m learning
+I build HTTP APIs with explicit request and response contracts. For interactive applications, I use socket connections to exchange updates while keeping durable application state separate from the connection itself. Reconnects, duplicate requests and concurrent updates are cases I want to make observable and testable.
 
-- **Distributed systems** — failure recovery, coordination, and the limits of leases and locks.
-- **Storage engines** — write-ahead logging, immutable records and replay.
-- **Program analysis** — syntax trees, dependency graphs and the limits of static analysis.
-- **Full-stack architecture** — typed API boundaries, real-time updates and accessible interfaces.
-- **Applied AI** — integrating model-driven steps into workflows with inspectable inputs and outputs.
+### Source analysis
 
-## What I’m building toward
+I use syntax trees and dependency graphs to explore relationships across a codebase. These models can help identify the files affected by a change. I’m also interested in where static analysis loses information, particularly around dynamic behavior.
 
-I want to go deeper into backend infrastructure and developer tooling while continuing to build complete applications. My current interests include:
+## Selected repositories
 
-- Storage systems that can replay a sequence of changes after a restart.
-- Tools that help developers understand the impact of a code change.
-- Real-time applications that handle reconnects and concurrent requests.
-- Interfaces that make system state visible and useful to the person operating them.
+| Repository | What you’ll find |
+| --- | --- |
+| [Axiom](https://github.com/Dhyanesh2603/axiom) | Rust storage engine with immutable assertions, causal links and composable views. |
+| [Nous](https://github.com/Dhyanesh2603/Nous) | Local-first source analysis with parsing, dependency graphs and an interactive interface. |
+| [Vaultix](https://github.com/Dhyanesh2603/Vaultix) | FastAPI file storage with SHA-256 deduplication, version history and sharing. |
+| [MockForge](https://github.com/Dhyanesh2603/MockForge) | Technical interview and coding platform with a real-time multiplayer arena. |
+| [MyOs](https://github.com/Dhyanesh2603/MyOs) | Operating-system experiments and a browser desktop environment. |
+| [Algora](https://github.com/Dhyanesh2603/algora) | Algorithm visualization with deterministic execution traces and interactive rendering. |
+| [WorkLogix](https://github.com/Dhyanesh2603/worklogix) | Desktop activity tracking and a web portal for timesheet management. |
+
+## Frontend development
+
+I use React and TypeScript to build interfaces around APIs and live state. I care about loading, empty and error states, keyboard access, and keeping the data model understandable as a view grows.
+
+For visualization-heavy work, I separate the data or execution trace from its rendering. That lets a graph, editor or playback control reuse the same underlying state and makes it easier to inspect unexpected behavior.
+
+## Tools I use
+
+| Task | Tools |
+| --- | --- |
+| Build and inspect APIs | FastAPI · Node.js · HTTP clients |
+| Model and query data | PostgreSQL · SQLite · SQLAlchemy |
+| Run local services | Docker Compose |
+| Explore source structure | Tree-sitter · NetworkX |
+| Build interfaces | React · TypeScript · Tailwind CSS |
+| Review changes | Git · GitHub |
 
 ## GitHub activity
 
@@ -58,4 +87,4 @@ I want to go deeper into backend infrastructure and developer tooling while cont
 
 I’m interested in software engineering internships and collaborations involving backend systems, developer tools and full-stack applications.
 
-[Email](mailto:dhyanesh263@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/) · [Repositories](https://github.com/Dhyanesh2603?tab=repositories)
+[Email](mailto:dhyanesh263@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/) · [All repositories](https://github.com/Dhyanesh2603?tab=repositories)
