@@ -1,16 +1,19 @@
-<img width="100%" src="assets/stack/hero.svg" alt="Dhyanesh S — Computer Science student at VIT Vellore, interested in backend systems, developer tools and applied AI">
+# Dhyanesh S
 
-<p align="center">
-<a href="https://github.com/Dhyanesh2603/portfolio">Portfolio</a> ·
-<a href="https://www.linkedin.com/in/dhyanesh-s-6a42b3411/">LinkedIn</a> ·
-<a href="mailto:dhyanesh263@gmail.com">Email</a>
-</p>
+**Computer Science · VIT Vellore**
+
+Building intelligent systems, developer tools and backend infrastructure.
+
+[Portfolio](https://github.com/Dhyanesh2603/portfolio) · [LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/) · [Email](mailto:dhyanesh263@gmail.com)
 
 ---
 
-## About
+## About me
 
-I build applications from the API and database to the interface. My work focuses on storage, code analysis and real-time services. At MAA Business Solutions, I work on internal data-processing pipelines and workflow automation.
+- **Focus** — Backend systems, software architecture and developer tooling
+- **Currently building** — Storage engines and code intelligence tools
+- **Applied work** — Data pipelines and workflow automation at MAA Business Solutions
+- **Open to** — Engineering internships and open-source collaboration
 
 ## Selected work
 
