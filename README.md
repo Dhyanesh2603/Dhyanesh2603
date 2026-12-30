@@ -1,105 +1,47 @@
-<img src="assets/nightshift/skyline.svg" width="100%" alt="Dhyanesh S — Full-stack developer in Vellore, India. Backend systems and developer tools.">
+<img width="100%" src="assets/orbit/orbit.svg" alt="Dhyanesh S — Full-stack developer focused on backend systems and developer tools. Computer Science at VIT Vellore.">
 
 <p align="center">
-<a href="https://www.linkedin.com/in/dhyanesh-s-6a42b3411/"><img src="assets/nightshift/linkedin.svg" width="32%" alt="LinkedIn"></a>
-<a href="mailto:dhyanesh263@gmail.com"><img src="assets/nightshift/email.svg" width="32%" alt="Email"></a>
-<a href="https://github.com/Dhyanesh2603?tab=repositories"><img src="assets/nightshift/repos.svg" width="32%" alt="Repositories"></a>
+<a href="SOURCE.md"><img width="24%" src="assets/orbit/nav-guide.svg" alt="Source guide"></a><a href="https://github.com/Dhyanesh2603?tab=repositories"><img width="24%" src="assets/orbit/nav-repos.svg" alt="Repositories"></a><a href="https://www.linkedin.com/in/dhyanesh-s-6a42b3411/"><img width="24%" src="assets/orbit/nav-linkedin.svg" alt="LinkedIn"></a><a href="mailto:dhyanesh263@gmail.com"><img width="24%" src="assets/orbit/nav-email.svg" alt="Email"></a>
 </p>
 
-I’m **Dhyanesh**, a Computer Science undergraduate at **VIT Vellore**. I build full-stack apps and developer tools. My favorite problems start with a simple action like clicking **Delete** and end up deep in the database.
+I’m **Dhyanesh S**, a Computer Science undergraduate at **VIT Vellore**. I build full-stack software, from Rust storage engines to React interfaces. I’m especially interested in what happens when two requests race, a connection drops, or a file outlives its owner.
 
-## Project directory
+## Selected builds
 
-<p align="center">
-<a href="https://github.com/Dhyanesh2603/axiom"><img src="assets/nightshift/axiom.svg" width="49%" alt="axiom · Rust storage engine"></a>
-<a href="https://github.com/Dhyanesh2603/Nous"><img src="assets/nightshift/nous.svg" width="49%" alt="Nous · Code intelligence"></a><br>
-<a href="https://github.com/Dhyanesh2603/Vaultix"><img src="assets/nightshift/vaultix.svg" width="49%" alt="Vaultix · File storage"></a>
-<a href="https://github.com/Dhyanesh2603/MockForge"><img src="assets/nightshift/mockforge.svg" width="49%" alt="MockForge · Real-time coding"></a>
-</p>
+<a href="https://github.com/Dhyanesh2603/axiom"><img width="100%" src="assets/orbit/axiom.svg" alt="Axiom — A history of what changed and what caused it. Rust, TCP, Write-ahead logging"></a>
 
-**Try it in your browser** &nbsp; / &nbsp; [Open the Onyx desktop ↗](https://os-onyx.vercel.app) &nbsp; · &nbsp; [Step through an algorithm in Algora ↗](https://algora-engine.vercel.app)
+<a href="https://github.com/Dhyanesh2603/Nous"><img width="100%" src="assets/orbit/Nous.svg" alt="Nous — Trace a code change back to its callers. Python, Tree-sitter, React"></a>
 
-## Under the hood
+<a href="https://github.com/Dhyanesh2603/Vaultix"><img width="100%" src="assets/orbit/Vaultix.svg" alt="Vaultix — Share identical bytes across separate file histories. FastAPI, SQLAlchemy, SHA-256"></a>
 
-<details>
-<summary><strong>00 &nbsp; Vaultix</strong> &nbsp; / &nbsp; What survives a delete?</summary>
+<a href="https://github.com/Dhyanesh2603/MockForge"><img width="100%" src="assets/orbit/MockForge.svg" alt="MockForge — Keep two candidates in sync during a coding match. Node.js, Socket.IO, PostgreSQL"></a>
 
-Two people upload the same PDF to [Vaultix](https://github.com/Dhyanesh2603/Vaultix). One replaces it with a newer draft. The other permanently deletes their copy. Can the server reclaim the original bytes?
+<a href="https://github.com/Dhyanesh2603/MyOs"><img width="100%" src="assets/orbit/MyOs.svg" alt="Onyx — A bare-metal kernel and a browser desktop. Rust, TypeScript, IndexedDB"></a>
 
-```diff
-- Sam    / report.pdf     → original
-+ Sam    / report.pdf     → revised
-- Alex   / copy.pdf       → original
-```
+**Open in your browser** &nbsp; · &nbsp; [Onyx desktop ↗](https://os-onyx.vercel.app) &nbsp; · &nbsp; [Algora visualizer ↗](https://algora-engine.vercel.app)
 
-**Keep the original.** Sam can still roll back to it.
+## Inside the code
 
-```text
-Sam
- ├─ current version ──── revised
- └─ previous version ─── original
-                           ↑
-                  still referenced
-```
+Pick a question to jump to the implementation.
 
-I use one SHA-256 digest per file. Before removing the bytes, the cleanup function checks both user files and historical versions. That second check is what keeps rollback working.
-
-[Read the cleanup function ↗](https://github.com/Dhyanesh2603/Vaultix/blob/076b36883cb4b56c77f5aee83012ff7eaa2dd0ff/main.py#L258-L268) &nbsp; · &nbsp; [See how uploads share storage ↗](https://github.com/Dhyanesh2603/Vaultix/blob/076b36883cb4b56c77f5aee83012ff7eaa2dd0ff/main.py#L744-L776)
-
-</details>
+| System | Engineering question |
+| :--- | :--- |
+| **Vaultix** | [What survives a delete?](SOURCE.md#vaultix) |
+| **Axiom** | [Why does an update need two histories?](SOURCE.md#axiom) |
+| **Nous** | [Which files could break after a one-line edit?](SOURCE.md#nous) |
+| **TheLastSeat** | [What if a worker outlives its Redis lock?](SOURCE.md#thelastseat) |
+| **MockForge** | [What happens when a candidate reconnects?](SOURCE.md#mockforge) |
 
 <details>
-<summary><strong>01 &nbsp; Axiom</strong> &nbsp; / &nbsp; Why does an update need two histories?</summary>
+<summary><strong>Tools I use</strong></summary>
 
-Suppose a payment changes an invoice from pending to paid. The new status **replaces** the pending status. The payment **caused** the change. Those links point to different facts.
-
-In my Rust storage engine, each immutable assertion carries both sets of links.
-
-```rust
-pub supersedes: BTreeSet<AssertionId>,
-pub causes: BTreeSet<AssertionId>,
-```
-
-[Explore Axiom](https://github.com/Dhyanesh2603/axiom) &nbsp; · &nbsp; [Read the assertion type ↗](https://github.com/Dhyanesh2603/axiom/blob/9e203c48382a5d1ab7cbbe255e262a9837edd624/crates/axiom-core/src/assertion.rs#L15-L30)
-
-</details>
-
-<details>
-<summary><strong>02 &nbsp; Nous</strong> &nbsp; / &nbsp; Which files could break after a one-line edit?</summary>
-
-```text
-checkout.ts ─┐
-             ├── cart.ts ── money.ts
-receipt.ts ──┘
-```
-
-If I change `money.ts`, I want to follow imports backwards. In this example, that takes me to `cart.ts`, then to both screens that use it.
-
-I built Nous with Tree-sitter, NetworkX and React. The graph gives reviewers a shortlist of files to inspect. Runtime behavior can still hide dependencies.
-
-[Explore Nous](https://github.com/Dhyanesh2603/Nous) &nbsp; · &nbsp; [Follow an import into the graph ↗](https://github.com/Dhyanesh2603/Nous/blob/d0dd117c4931f32f80cc8664a37fd62ff473a8bb/backend/app/graph/dependency_graph.py#L41-L81)
-
-</details>
-
-<details>
-<summary><strong>03 &nbsp; TheLastSeat</strong> &nbsp; / &nbsp; What if a worker outlives its Redis lock?</summary>
-
-A worker can pause long enough for another request to acquire the same lease. The first worker may resume with an outdated view of the seat.
-
-My reservation service uses Redis to limit contention. It then locks the PostgreSQL row and checks the seat’s current state before creating a hold.
-
-[Explore Praxis](https://github.com/Dhyanesh2603/Praxis) &nbsp; · &nbsp; [Inspect the reservation checks ↗](https://github.com/Dhyanesh2603/Praxis/blob/5d0c1ff7761f70d8c8be9a6d8db68f2606d73bfa/the-last-seat/backend/app/services/seat_service.py#L65-L125)
-
-</details>
-
-<details>
-<summary><strong>04 &nbsp; MockForge</strong> &nbsp; / &nbsp; What happens when a candidate reconnects?</summary>
-
-The socket is temporary. The candidate’s place in a coding match needs to last longer.
-
-I built a React coding arena with Socket.IO rooms. The join handler associates the connection with a room and user, updates the participant record, then loads the match state.
-
-[Explore MockForge](https://github.com/Dhyanesh2603/MockForge) &nbsp; · &nbsp; [Read the join handler ↗](https://github.com/Dhyanesh2603/MockForge/blob/36f42342f95f116f9e29d4d595767fd4356b1fcc/server/src/services/clashSocketService.js#L23-L42)
+| Area | Stack |
+| --- | --- |
+| Systems | Rust, C++, Linux, Docker |
+| Backend | Python, FastAPI, Node.js, Express, Socket.IO |
+| Storage | PostgreSQL, SQLite, Redis, SQLAlchemy |
+| Interfaces | TypeScript, React, Three.js, Dart, Flutter |
+| Analysis | Tree-sitter, NetworkX, Graph-RAG |
 
 </details>
 
@@ -115,8 +57,8 @@ I built a React coding arena with Socket.IO rooms. The join handler associates t
 
 </details>
 
-<img src="assets/nightshift/stack.svg" width="100%" alt="Systems: Rust, C++, Linux, Docker. Services: Python, FastAPI, Node.js, Express, Socket.IO. Data: PostgreSQL, SQLite, Redis, SQLAlchemy. UI: TypeScript, React, Three.js, Dart, Flutter. Analysis: Tree-sitter, NetworkX, Graph-RAG.">
+---
 
-### Let’s build something together
+**I’m looking for software engineering internships** in backend infrastructure, full-stack development and developer tools.
 
-I’m looking for **software engineering internships** in backend infrastructure, developer tools and full-stack development. [dhyanesh263@gmail.com](mailto:dhyanesh263@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/)
+[dhyanesh263@gmail.com](mailto:dhyanesh263@gmail.com) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/) &nbsp; / &nbsp; [All repositories](https://github.com/Dhyanesh2603?tab=repositories)
