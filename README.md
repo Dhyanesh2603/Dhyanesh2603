@@ -1,35 +1,46 @@
-# Dhyanesh S
+![Dhyanesh S — Full-stack developer focused on backend systems and developer tools, studying Computer Science at VIT Vellore](assets/atlas/header.svg)
 
-Computer Science undergraduate at VIT Vellore focusing on systems programming, developer tooling, static analysis, and applied AI.
+[LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/) &nbsp; · &nbsp; [Email](mailto:dhyanesh263@gmail.com) &nbsp; · &nbsp; [Repositories](https://github.com/Dhyanesh2603?tab=repositories)
 
-## Selected Projects
+I build full-stack applications, with most of my work on the backend. In Vaultix, two people can upload the same file and share one stored copy. The tricky part is making sure one person can delete their file without breaking the other person’s download.
 
-| Project | Stack | Description |
+## Selected systems
+
+| [![Axiom storage layers](assets/atlas/axiom.svg)](https://github.com/Dhyanesh2603/axiom) | [![Nous caller graph](assets/atlas/nous.svg)](https://github.com/Dhyanesh2603/Nous) | [![Vaultix file references](assets/atlas/vaultix.svg)](https://github.com/Dhyanesh2603/Vaultix) |
 | :--- | :--- | :--- |
-| [axiom](https://github.com/Dhyanesh2603/axiom) | Rust | Storage engine built on identities, n-ary assertions, and composable frames with WAL/segment storage, AQL, differential views, vector ANN, and Merkle-DAG TCP sync. |
-| [Nous](https://github.com/Dhyanesh2603/Nous) | Python, TypeScript | Local-first static codebase analysis and architecture intelligence tool using Tree-sitter ASTs, dependency/call graphs, SAST, and Graph-RAG. |
-| [algora](https://github.com/Dhyanesh2603/algora) | TypeScript, React, Three.js | Deterministic algorithm visualization engine covering 57 algorithms across 19 domains with 2D SVG and 3D WebGL stages, 5-language code sync, and PNG/GIF/WebM export. |
-| [MyOs](https://github.com/Dhyanesh2603/MyOs) | Rust, TypeScript, React | Monorepo containing a bare-metal `x86_64` `#![no_std]` Rust kernel (Ring-3 ELF64, ATA PIO, E1000 NIC, VFS, shell) and a browser desktop environment backed by IndexedDB. |
-| [Vaultix](https://github.com/Dhyanesh2603/Vaultix) | Python, FastAPI, HTML/JS | Multi-user file storage server with SHA-256 content-addressed deduplication, version rollback, in-browser code/image editors, expiring share links, and a REST API. |
-| [MockForge](https://github.com/Dhyanesh2603/MockForge) | JavaScript | Technical interview simulator with a multi-language code execution sandbox and real-time 1v1 coding arena. |
-| [festpass-ticketing](https://github.com/Dhyanesh2603/festpass-ticketing) | TypeScript | Event ticketing and pass management platform. |
-| [uniemu](https://github.com/Dhyanesh2603/uniemu) | Python | Emulator tooling and execution environment. |
+| **[Axiom](https://github.com/Dhyanesh2603/axiom)** | **[Nous](https://github.com/Dhyanesh2603/Nous)** | **[Vaultix](https://github.com/Dhyanesh2603/Vaultix)** |
+| A Rust storage engine with two kinds of history. One tracks which facts changed. The other tracks what caused each change. | A local code explorer that turns syntax trees into dependency graphs. Change a symbol and trace its callers. | A file store that shares identical bytes across accounts while keeping ownership and version history separate. |
+| Rust · TCP · Write-ahead logging | Python · Tree-sitter · React | FastAPI · SQLAlchemy · SHA-256 |
 
-## Project Collections
+## Across the stack
 
-- [Praxis](https://github.com/Dhyanesh2603/Praxis) — Backend, distributed systems, and developer tooling projects (`campus-sensor-engine`, `the-last-seat`, `change-detector`, `culprit`, `proxy-proof`).
-- [web-and-blogs](https://github.com/Dhyanesh2603/web-and-blogs) — Web publications and frontend sites (`ggblog`, `personal-blog`, `thewatercrew`).
-- [flutter-apps](https://github.com/Dhyanesh2603/flutter-apps) — Flutter and Dart mobile/web prototypes (`idem`, `finders-keepers`, `arete`).
+**[MockForge](https://github.com/Dhyanesh2603/MockForge)** &nbsp; / &nbsp; Real-time collaboration<br>
+I built a coding arena where two candidates share a match room. Socket.IO handles live events, and PostgreSQL keeps participant records beyond the lifetime of a connection.
 
-## Technical Stack
+**[Onyx](https://github.com/Dhyanesh2603/MyOs)** &nbsp; / &nbsp; Operating systems<br>
+Two projects share this repository. One is a bare-metal x86-64 kernel in Rust. The other is a [browser desktop](https://os-onyx.vercel.app) with React windows and local storage.
 
-- **Languages:** Rust, Python, TypeScript, JavaScript, C++, Java, Dart, SQL
-- **Systems & Backend:** FastAPI, Node.js, PostgreSQL, SQLite, Redis, Supabase, Docker
-- **Frontend & Mobile:** React, Vite, Tailwind CSS, Three.js, Flutter
-- **AI & Analysis:** Tree-sitter, NetworkX, Graph-RAG, LLM tooling
+**[Algora](https://github.com/Dhyanesh2603/algora)** &nbsp; / &nbsp; Algorithm visualization<br>
+I built a [visualizer](https://algora-engine.vercel.app) that keeps source code in sync with each step of an algorithm across SVG and WebGL views.
 
-## Contact
+<details>
+<summary><strong>More projects and collections</strong></summary>
 
-- GitHub: [github.com/Dhyanesh2603](https://github.com/Dhyanesh2603)
-- Email: [dhyanesh263@gmail.com](mailto:dhyanesh263@gmail.com)
-- LinkedIn: [linkedin.com/in/dhyanesh-s-6a42b3411](https://www.linkedin.com/in/dhyanesh-s-6a42b3411)
+- [Praxis](https://github.com/Dhyanesh2603/Praxis) — Backend services covering seat reservations, telemetry, change detection, and incident attribution.
+- [FestPass](https://github.com/Dhyanesh2603/festpass-ticketing) — Timed seat holds, payments, and QR check-in for events.
+- [UniEmu](https://github.com/Dhyanesh2603/uniemu) — Binary inspection and emulation tools.
+- [Flutter apps](https://github.com/Dhyanesh2603/flutter-apps) — Offline productivity, campus lost and found, and study tools.
+- [Web and blogs](https://github.com/Dhyanesh2603/web-and-blogs) — Editorial sites and frontend projects.
+
+</details>
+
+## Tools I work with
+
+| Area | Technologies |
+| --- | --- |
+| Systems & data | Rust, C++, SQL, PostgreSQL, Redis, SQLite |
+| APIs & services | Python, FastAPI, Node.js, Express, Socket.IO |
+| Interfaces | TypeScript, JavaScript, React, Three.js, Dart, Flutter |
+| Code analysis & infrastructure | Tree-sitter, NetworkX, Docker, Git, Linux |
+
+I’m interested in software engineering internships, especially on teams building backend infrastructure and developer tools. [Get in touch](mailto:dhyanesh263@gmail.com).
