@@ -1,101 +1,35 @@
-<div align="center">
-  <picture><img src="./assets/v2/intro.svg" width="100%" alt="Dhyanesh S. Computer Science, VIT Vellore. Building intelligent systems, developer tools, and scalable software. AI, Systems, Developer Tools." /></picture>
-</div>
+# Dhyanesh S
 
-<br />
+Computer Science undergraduate at VIT Vellore focusing on systems programming, developer tooling, static analysis, and applied AI.
 
-<p align="center">
-  <a href="#flagship-systems">Featured Systems</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#collections">Engineering Collections</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#stack">Technical Stack</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#contact">Contact</a>
-</p>
+## Selected Projects
 
-<picture><img src="./assets/v2/line.svg" width="100%" alt="" /></picture>
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| [axiom](https://github.com/Dhyanesh2603/axiom) | Rust | Storage engine built on identities, n-ary assertions, and composable frames with WAL/segment storage, AQL, differential views, vector ANN, and Merkle-DAG TCP sync. |
+| [Nous](https://github.com/Dhyanesh2603/Nous) | Python, TypeScript | Local-first static codebase analysis and architecture intelligence tool using Tree-sitter ASTs, dependency/call graphs, SAST, and Graph-RAG. |
+| [algora](https://github.com/Dhyanesh2603/algora) | TypeScript, React, Three.js | Deterministic algorithm visualization engine covering 57 algorithms across 19 domains with 2D SVG and 3D WebGL stages, 5-language code sync, and PNG/GIF/WebM export. |
+| [MyOs](https://github.com/Dhyanesh2603/MyOs) | Rust, TypeScript, React | Monorepo containing a bare-metal `x86_64` `#![no_std]` Rust kernel (Ring-3 ELF64, ATA PIO, E1000 NIC, VFS, shell) and a browser desktop environment backed by IndexedDB. |
+| [Vaultix](https://github.com/Dhyanesh2603/Vaultix) | Python, FastAPI, HTML/JS | Multi-user file storage server with SHA-256 content-addressed deduplication, version rollback, in-browser code/image editors, expiring share links, and a REST API. |
+| [MockForge](https://github.com/Dhyanesh2603/MockForge) | JavaScript | Technical interview simulator with a multi-language code execution sandbox and real-time 1v1 coding arena. |
+| [festpass-ticketing](https://github.com/Dhyanesh2603/festpass-ticketing) | TypeScript | Event ticketing and pass management platform. |
+| [uniemu](https://github.com/Dhyanesh2603/uniemu) | Python | Emulator tooling and execution environment. |
 
-### Currently
+## Project Collections
 
-<picture><img src="./assets/v2/now.svg" width="100%" alt="Building architecture-aware developer tools and code intelligence. Researching LLM reasoning grounded in static analysis and retrieval. Deepening knowledge in distributed systems, consensus protocols, storage engines." /></picture>
+- [Praxis](https://github.com/Dhyanesh2603/Praxis) — Backend, distributed systems, and developer tooling projects (`campus-sensor-engine`, `the-last-seat`, `change-detector`, `culprit`, `proxy-proof`).
+- [web-and-blogs](https://github.com/Dhyanesh2603/web-and-blogs) — Web publications and frontend sites (`ggblog`, `personal-blog`, `thewatercrew`).
+- [flutter-apps](https://github.com/Dhyanesh2603/flutter-apps) — Flutter and Dart mobile/web prototypes (`idem`, `finders-keepers`, `arete`).
 
-<picture><img src="./assets/v2/line.svg" width="100%" alt="" /></picture>
+## Technical Stack
 
-<h3 id="flagship-systems">Top Flagship Systems</h3>
+- **Languages:** Rust, Python, TypeScript, JavaScript, C++, Java, Dart, SQL
+- **Systems & Backend:** FastAPI, Node.js, PostgreSQL, SQLite, Redis, Supabase, Docker
+- **Frontend & Mobile:** React, Vite, Tailwind CSS, Three.js, Flutter
+- **AI & Analysis:** Tree-sitter, NetworkX, Graph-RAG, LLM tooling
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/Dhyanesh2603/Nous"><img src="./assets/v2/nous.svg" width="100%" alt="Nous — Software Architecture Intelligence Platform" /></a>
-      <p align="center"><sub>Static codebase analysis, polyglot AST dependency graphs &amp; Graph-RAG architecture intelligence.</sub></p>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/Dhyanesh2603/Vaultix"><img src="./assets/v2/vaultix.svg" width="100%" alt="Vaultix — Secure Cloud Storage Platform" /></a>
-      <p align="center"><sub>Cloud storage platform with SHA-256 content-addressed deduplication, version rollback &amp; in-browser editors.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/Dhyanesh2603/MyOs"><img src="./assets/v2/flowos.svg" width="100%" alt="Onyx OS — Web Desktop Operating System" /></a>
-      <p align="center"><sub>Hardware-accelerated web desktop OS with 120 FPS window compositor, Web Audio synth &amp; IndexedDB VFS.</sub></p>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/Dhyanesh2603/MockForge"><img src="./assets/v2/mockforge.svg" width="100%" alt="MockForge — AI Interview Engineering Platform" /></a>
-      <p align="center"><sub>AI technical interview simulator, multi-language code sandbox &amp; real-time 1v1 multiplayer coding arena.</sub></p>
-    </td>
-  </tr>
-</table>
+## Contact
 
-<picture><img src="./assets/v2/line.svg" width="100%" alt="" /></picture>
-
-<h3 id="collections">Curated Project Collections</h3>
-
-<table>
-  <tr>
-    <th width="34%">⚡ <a href="https://github.com/Dhyanesh2603/Praxis">Praxis</a></th>
-    <th width="33%">🌐 <a href="https://github.com/Dhyanesh2603/web-and-blogs">web-and-blogs</a></th>
-    <th width="33%">📱 <a href="https://github.com/Dhyanesh2603/flutter-apps">flutter-apps</a></th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <sub>Backend, distributed systems &amp; developer tooling sprints:</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/Praxis/tree/main/campus-sensor-engine"><b>Campus Sensor Engine</b></a> <i>(FastAPI + Redis)</i><br />
-      • <a href="https://github.com/Dhyanesh2603/Praxis/tree/main/the-last-seat"><b>TheLastSeat</b></a> <i>(High-concurrency ticketing)</i><br />
-      • <a href="https://github.com/Dhyanesh2603/Praxis/tree/main/change-detector"><b>Change Detector</b></a> <i>(Playwright visual diffing)</i><br />
-      • <a href="https://github.com/Dhyanesh2603/Praxis/tree/main/culprit"><b>Culprit</b></a> <i>(Incident-to-commit attribution)</i><br />
-      • <a href="https://github.com/Dhyanesh2603/Praxis/tree/main/proxy-proof"><b>ProxyProof</b></a> <i>(BLE attendance verification)</i>
-    </td>
-    <td valign="top">
-      <sub>Web publications, blogs &amp; showcase sites:</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/web-and-blogs/tree/main/ggblog"><b>GGBlog</b></a> <i>(React + TS web novel reader)</i><br />
-      • <a href="https://github.com/Dhyanesh2603/web-and-blogs/tree/main/personal-blog"><b>Personal Editorial Blog</b></a> <i>(HTML/CSS/JS)</i><br />
-      • <a href="https://github.com/Dhyanesh2603/web-and-blogs/tree/main/thewatercrew"><b>The Water Crew</b></a> <i>(VIT research lab site)</i>
-    </td>
-    <td valign="top">
-      <sub>Flutter &amp; Dart mobile/web prototypes:</sub><br /><br />
-      • <a href="https://github.com/Dhyanesh2603/flutter-apps/tree/main/idem"><b>Idem</b></a> <i>(Offline-first SQLite workstation)</i><br />
-      • <a href="https://github.com/Dhyanesh2603/flutter-apps/tree/main/finders-keepers"><b>Finders Keepers</b></a> <i>(Campus lost &amp; found)</i><br />
-      • <a href="https://github.com/Dhyanesh2603/flutter-apps/tree/main/arete"><b>Arete</b></a> <i>(Modular workspace prototype)</i>
-    </td>
-  </tr>
-</table>
-
-<picture><img src="./assets/v2/line.svg" width="100%" alt="" /></picture>
-
-<h3 id="stack">Technical Stack</h3>
-
-<picture><img src="./assets/v2/stack.svg" width="100%" alt="Languages: Java, Python, C++, TypeScript, JavaScript, Dart, SQL. Software Engineering: React, React Native, Flutter, Node.js, FastAPI, PostgreSQL, Supabase. AI Engineering: Machine Learning, Deep Learning, LLM Applications, RAG Systems. Foundations: Data Structures, Networks, Operating Systems, Databases, Distributed Systems." /></picture>
-
-<picture><img src="./assets/v2/line.svg" width="100%" alt="" /></picture>
-
-<h3 id="contact">Contact &amp; Connect</h3>
-
-Open to **SDE, AI Engineering and Systems** opportunities.
-
-<p>
-  <a href="https://github.com/Dhyanesh2603"><img src="./assets/v2/btn-github.svg" height="48" alt="GitHub: @Dhyanesh2603" /></a>&nbsp;&nbsp;
-  <a href="mailto:dhyanesh263@gmail.com"><img src="./assets/v2/btn-email.svg" height="48" alt="Email: dhyanesh263@gmail.com" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/dhyanesh-s-6a42b3411"><img src="./assets/v2/btn-linkedin.svg" height="48" alt="LinkedIn: Dhyanesh S" /></a>
-</p>
-
-<br />
-
-<picture><img src="./assets/v2/end.svg" width="100%" alt="Dhyanesh S · Vellore, IN" /></picture>
+- GitHub: [github.com/Dhyanesh2603](https://github.com/Dhyanesh2603)
+- Email: [dhyanesh263@gmail.com](mailto:dhyanesh263@gmail.com)
+- LinkedIn: [linkedin.com/in/dhyanesh-s-6a42b3411](https://www.linkedin.com/in/dhyanesh-s-6a42b3411)
