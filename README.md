@@ -1,20 +1,28 @@
-```text
-███  █  █ █   █  ██  █   █ ████  ███ █  █
-█  █ █  █  █ █  █  █ ██  █ █    █    █  █
-█  █ ████   █   ████ █ █ █ ███   ██  ████
-█  █ █  █   █   █  █ █  ██ █       █ █  █
-███  █  █   █   █  █ █   █ ████ ███  █  █
-```
+<img src="assets/nightshift/skyline.svg" width="100%" alt="Dhyanesh S — Full-stack developer in Vellore, India. Backend systems and developer tools.">
 
-# Dhyanesh S &nbsp; / &nbsp; Full-stack developer
+<p align="center">
+<a href="https://www.linkedin.com/in/dhyanesh-s-6a42b3411/"><img src="assets/nightshift/linkedin.svg" width="32%" alt="LinkedIn"></a>
+<a href="mailto:dhyanesh263@gmail.com"><img src="assets/nightshift/email.svg" width="32%" alt="Email"></a>
+<a href="https://github.com/Dhyanesh2603?tab=repositories"><img src="assets/nightshift/repos.svg" width="32%" alt="Repositories"></a>
+</p>
 
-**Backend systems & developer tools** &nbsp; · &nbsp; Computer Science at VIT Vellore
+I’m **Dhyanesh**, a Computer Science undergraduate at **VIT Vellore**. I build full-stack apps and developer tools. My favorite problems start with a simple action like clicking **Delete** and end up deep in the database.
 
-[LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/) &nbsp; / &nbsp; [Email](mailto:dhyanesh263@gmail.com) &nbsp; / &nbsp; [All repositories](https://github.com/Dhyanesh2603?tab=repositories)
+## Project directory
 
-I build software from the storage layer up to the interface. My favorite problems start with a simple action like clicking **Delete** and end up somewhere deep in the database.
+<p align="center">
+<a href="https://github.com/Dhyanesh2603/axiom"><img src="assets/nightshift/axiom.svg" width="49%" alt="axiom · Rust storage engine"></a>
+<a href="https://github.com/Dhyanesh2603/Nous"><img src="assets/nightshift/nous.svg" width="49%" alt="Nous · Code intelligence"></a><br>
+<a href="https://github.com/Dhyanesh2603/Vaultix"><img src="assets/nightshift/vaultix.svg" width="49%" alt="Vaultix · File storage"></a>
+<a href="https://github.com/Dhyanesh2603/MockForge"><img src="assets/nightshift/mockforge.svg" width="49%" alt="MockForge · Real-time coding"></a>
+</p>
 
-## What survives a delete?
+**Try it in your browser** &nbsp; / &nbsp; [Open the Onyx desktop ↗](https://os-onyx.vercel.app) &nbsp; · &nbsp; [Step through an algorithm in Algora ↗](https://algora-engine.vercel.app)
+
+## Under the hood
+
+<details>
+<summary><strong>00 &nbsp; Vaultix</strong> &nbsp; / &nbsp; What survives a delete?</summary>
 
 Two people upload the same PDF to [Vaultix](https://github.com/Dhyanesh2603/Vaultix). One replaces it with a newer draft. The other permanently deletes their copy. Can the server reclaim the original bytes?
 
@@ -23,9 +31,6 @@ Two people upload the same PDF to [Vaultix](https://github.com/Dhyanesh2603/Vaul
 + Sam    / report.pdf     → revised
 - Alex   / copy.pdf       → original
 ```
-
-<details>
-<summary><strong>Reveal the missing reference</strong> &nbsp; · &nbsp; Python / SQLAlchemy</summary>
 
 **Keep the original.** Sam can still roll back to it.
 
@@ -42,8 +47,6 @@ I use one SHA-256 digest per file. Before removing the bytes, the cleanup functi
 [Read the cleanup function ↗](https://github.com/Dhyanesh2603/Vaultix/blob/076b36883cb4b56c77f5aee83012ff7eaa2dd0ff/main.py#L258-L268) &nbsp; · &nbsp; [See how uploads share storage ↗](https://github.com/Dhyanesh2603/Vaultix/blob/076b36883cb4b56c77f5aee83012ff7eaa2dd0ff/main.py#L744-L776)
 
 </details>
-
-## Choose a code path
 
 <details>
 <summary><strong>01 &nbsp; Axiom</strong> &nbsp; / &nbsp; Why does an update need two histories?</summary>
@@ -100,13 +103,6 @@ I built a React coding arena with Socket.IO rooms. The join handler associates t
 
 </details>
 
-## Things you can open
-
-| Project | Try this | Built with |
-| :--- | :--- | :--- |
-| [Onyx OS ↗](https://os-onyx.vercel.app) | Open Notes, save a thought, then reload the desktop. | [React · IndexedDB](https://github.com/Dhyanesh2603/MyOs) |
-| [Algora ↗](https://algora-engine.vercel.app) | Step through an algorithm and watch the code and visualization move together. | [TypeScript · Three.js](https://github.com/Dhyanesh2603/algora) |
-
 <details>
 <summary><strong>Browse the rest of my work</strong></summary>
 
@@ -119,14 +115,8 @@ I built a React coding arena with Socket.IO rooms. The join handler associates t
 
 </details>
 
-## My working stack
+<img src="assets/nightshift/stack.svg" width="100%" alt="Systems: Rust, C++, Linux, Docker. Services: Python, FastAPI, Node.js, Express, Socket.IO. Data: PostgreSQL, SQLite, Redis, SQLAlchemy. UI: TypeScript, React, Three.js, Dart, Flutter. Analysis: Tree-sitter, NetworkX, Graph-RAG.">
 
-```text
-Interfaces    TypeScript · React · Flutter
-Services      Python · FastAPI · Node.js
-Storage       PostgreSQL · Redis · SQLite
-Systems       Rust · C++ · Linux · Docker
-Analysis      Tree-sitter · NetworkX
-```
+### Let’s build something together
 
-**Looking for a software engineering intern?** I’m especially interested in backend infrastructure and developer tools. [Email me](mailto:dhyanesh263@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/).
+I’m looking for **software engineering internships** in backend infrastructure, developer tools and full-stack development. [dhyanesh263@gmail.com](mailto:dhyanesh263@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/)

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="76" viewBox="0 0 380 76"><title>LinkedIn</title><style>
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.18}}
+@keyframes send{to{stroke-dashoffset:-180}}
+@keyframes wave{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+@keyframes rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes fly{from{transform:translate(-15px,10px);opacity:0}20%,60%{opacity:1}to{transform:translate(210px,-50px);opacity:0}}
+.blink{animation:blink 3.8s ease-in-out infinite}.send{stroke-dasharray:9 81;animation:send 5s linear infinite}.wave{transform-box:fill-box;transform-origin:bottom;animation:wave 2.6s ease-in-out infinite}.rise{animation:rise 4s ease-in-out infinite}.fly{animation:fly 9s linear infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="0" y="0" width="380" height="76" fill="#101114" /><rect x="0" y="0" width="380" height="76" fill="#212328" /><rect x="17" y="15" width="46" height="46" fill="#ffdf41" /><text x="26" y="47" font-family="monospace" font-size="24" font-weight="800" letter-spacing="0" fill="#101114">in</text><text x="83" y="48" font-family="system-ui,sans-serif" font-size="27" font-weight="600" letter-spacing="0" fill="#f5f4ee">LinkedIn</text><path d="M329 49l21 -21m-21 0h21v21" stroke="#ffdf41" stroke-width="3" fill="none" /></svg>
