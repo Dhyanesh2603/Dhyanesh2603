@@ -1,4 +1,7 @@
-![Dhyanesh S — Full-stack developer focused on backend systems and developer tools, studying Computer Science at VIT Vellore](assets/atlas/header.svg)
+# Dhyanesh S
+
+**Full-stack developer focused on backend systems and developer tools**<br>
+Computer Science at VIT Vellore
 
 [LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/) &nbsp; · &nbsp; [Email](mailto:dhyanesh263@gmail.com) &nbsp; · &nbsp; [Repositories](https://github.com/Dhyanesh2603?tab=repositories)
 
@@ -6,9 +9,8 @@ I build full-stack applications, with most of my work on the backend. In Vaultix
 
 ## Selected systems
 
-| [![Axiom storage layers](assets/atlas/axiom.svg)](https://github.com/Dhyanesh2603/axiom) | [![Nous caller graph](assets/atlas/nous.svg)](https://github.com/Dhyanesh2603/Nous) | [![Vaultix file references](assets/atlas/vaultix.svg)](https://github.com/Dhyanesh2603/Vaultix) |
-| :--- | :--- | :--- |
 | **[Axiom](https://github.com/Dhyanesh2603/axiom)** | **[Nous](https://github.com/Dhyanesh2603/Nous)** | **[Vaultix](https://github.com/Dhyanesh2603/Vaultix)** |
+| :--- | :--- | :--- |
 | A Rust storage engine with two kinds of history. One tracks which facts changed. The other tracks what caused each change. | A local code explorer that turns syntax trees into dependency graphs. Change a symbol and trace its callers. | A file store that shares identical bytes across accounts while keeping ownership and version history separate. |
 | Rust · TCP · Write-ahead logging | Python · Tree-sitter · React | FastAPI · SQLAlchemy · SHA-256 |
 
