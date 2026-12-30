@@ -4,61 +4,55 @@
 <a href="SOURCE.md"><img width="24%" src="assets/orbit/nav-guide.svg" alt="Source guide"></a><a href="https://github.com/Dhyanesh2603?tab=repositories"><img width="24%" src="assets/orbit/nav-repos.svg" alt="Repositories"></a><a href="https://www.linkedin.com/in/dhyanesh-s-6a42b3411/"><img width="24%" src="assets/orbit/nav-linkedin.svg" alt="LinkedIn"></a><a href="mailto:dhyanesh263@gmail.com"><img width="24%" src="assets/orbit/nav-email.svg" alt="Email"></a>
 </p>
 
-I’m **Dhyanesh S**, a Computer Science undergraduate at **VIT Vellore**. I build full-stack software, from Rust storage engines to React interfaces. I’m especially interested in what happens when two requests race, a connection drops, or a file outlives its owner.
+I’m **Dhyanesh**, a Computer Science student at VIT Vellore. I like taking a system apart until I can explain the one line that keeps it from losing data.
 
-## Selected builds
+One example is [this cleanup check in Vaultix](https://github.com/Dhyanesh2603/Vaultix/blob/076b36883cb4b56c77f5aee83012ff7eaa2dd0ff/main.py#L258-L268). A file can disappear from every user’s current folder and still be the only copy of an older version. That’s why I check two tables before deleting the bytes.
 
-<a href="https://github.com/Dhyanesh2603/axiom"><img width="100%" src="assets/orbit/axiom.svg" alt="Axiom — A history of what changed and what caused it. Rust, TCP, Write-ahead logging"></a>
+## On my workbench
 
-<a href="https://github.com/Dhyanesh2603/Nous"><img width="100%" src="assets/orbit/Nous.svg" alt="Nous — Trace a code change back to its callers. Python, Tree-sitter, React"></a>
+- **Crash recovery.** If a write stops halfway through, which facts should survive a restart? I’m exploring that question with [Axiom’s deterministic simulator](https://github.com/Dhyanesh2603/axiom/tree/main/crates/axiom-sim).
+- **Code navigation.** If I rename an export, which callers will a static analyzer miss? I’m interested in the gap between [the import graph](https://github.com/Dhyanesh2603/Nous/blob/d0dd117c4931f32f80cc8664a37fd62ff473a8bb/backend/app/graph/dependency_graph.py#L41-L81) and what actually runs.
+- **Code review.** My rule is simple. If I can’t explain the failure case, I’m not ready to merge.
 
-<a href="https://github.com/Dhyanesh2603/Vaultix"><img width="100%" src="assets/orbit/Vaultix.svg" alt="Vaultix — Share identical bytes across separate file histories. FastAPI, SQLAlchemy, SHA-256"></a>
+## GitHub activity
 
-<a href="https://github.com/Dhyanesh2603/MockForge"><img width="100%" src="assets/orbit/MockForge.svg" alt="MockForge — Keep two candidates in sync during a coding match. Node.js, Socket.IO, PostgreSQL"></a>
+<img width="100%" src="assets/orbit/activity.svg" alt="GitHub contributions across 26 weeks, with active days, longest streak, weekly totals and weekday distribution.">
 
-<a href="https://github.com/Dhyanesh2603/MyOs"><img width="100%" src="assets/orbit/MyOs.svg" alt="Onyx — A bare-metal kernel and a browser desktop. Rust, TypeScript, IndexedDB"></a>
+<img width="100%" src="assets/orbit/languages.svg" alt="Language share by bytes across my public, non-fork repositories, excluding this profile.">
 
-**Open in your browser** &nbsp; · &nbsp; [Onyx desktop ↗](https://os-onyx.vercel.app) &nbsp; · &nbsp; [Algora visualizer ↗](https://algora-engine.vercel.app)
+<sub>Snapshot from 30 December 2026. The language chart measures code size. [How I generated these charts](scripts/dashboard.py)</sub>
 
-## Inside the code
+## Build with me
 
-Pick a question to jump to the implementation.
+**Got an import that fools a dependency graph?** [Send a small example to Nous](https://github.com/Dhyanesh2603/Nous/issues). Two or three files, the edge you expected, and the edge you got are enough to start a conversation.
 
-| System | Engineering question |
-| :--- | :--- |
-| **Vaultix** | [What survives a delete?](SOURCE.md#vaultix) |
-| **Axiom** | [Why does an update need two histories?](SOURCE.md#axiom) |
-| **Nous** | [Which files could break after a one-line edit?](SOURCE.md#nous) |
-| **TheLastSeat** | [What if a worker outlives its Redis lock?](SOURCE.md#thelastseat) |
-| **MockForge** | [What happens when a candidate reconnects?](SOURCE.md#mockforge) |
+**Interested in storage engines?** Try the same sequence of writes twice, interrupt one run, then compare the committed state after recovery. If you find a mismatch, [share the seed and steps in Axiom](https://github.com/Dhyanesh2603/axiom/issues).
 
 <details>
-<summary><strong>Tools I use</strong></summary>
+<summary><strong>How I like to work on a bug</strong></summary>
 
-| Area | Stack |
-| --- | --- |
-| Systems | Rust, C++, Linux, Docker |
-| Backend | Python, FastAPI, Node.js, Express, Socket.IO |
-| Storage | PostgreSQL, SQLite, Redis, SQLAlchemy |
-| Interfaces | TypeScript, React, Three.js, Dart, Flutter |
-| Analysis | Tree-sitter, NetworkX, Graph-RAG |
+1. Reduce it to the smallest input that still fails.
+2. Write down what must remain true after the operation.
+3. Turn that expectation into a test and watch it fail.
+4. Make the change, then rerun the original case and the test.
+
+[Read five decisions in the actual code](SOURCE.md)
 
 </details>
 
 <details>
-<summary><strong>Browse the rest of my work</strong></summary>
+<summary><strong>My everyday tools</strong></summary>
 
-- [Onyx Kernel](https://github.com/Dhyanesh2603/MyOs/tree/main/onyx-kernel) — A bare-metal x86-64 kernel in Rust, alongside the browser desktop.
-- [FestPass](https://github.com/Dhyanesh2603/festpass-ticketing) — Seat holds, payments and QR check-in.
-- [UniEmu](https://github.com/Dhyanesh2603/uniemu) — Binary inspection and emulation.
-- [Praxis](https://github.com/Dhyanesh2603/Praxis) — Backend services for reservations, telemetry, change detection and incident attribution.
-- [Flutter apps](https://github.com/Dhyanesh2603/flutter-apps) — Offline productivity, campus lost and found, and study tools.
-- [Web and blogs](https://github.com/Dhyanesh2603/web-and-blogs) — Editorial sites and frontend projects.
+| What I’m doing | What I reach for |
+| --- | --- |
+| Building APIs | Python, FastAPI, Node.js, Express |
+| Modeling state | Rust, PostgreSQL, SQLite, Redis |
+| Making tools visual | TypeScript, React, Three.js, Flutter |
+| Inspecting source | Tree-sitter, NetworkX |
+| Reproducing a backend issue | Docker Compose, Git, Linux |
 
 </details>
 
 ---
 
-**I’m looking for software engineering internships** in backend infrastructure, full-stack development and developer tools.
-
-[dhyanesh263@gmail.com](mailto:dhyanesh263@gmail.com) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/) &nbsp; / &nbsp; [All repositories](https://github.com/Dhyanesh2603?tab=repositories)
+I’m open to **software engineering internships** and collaborations on developer tools and backend infrastructure. [Email me](mailto:dhyanesh263@gmail.com) or [find me on LinkedIn](https://www.linkedin.com/in/dhyanesh-s-6a42b3411/).
