@@ -1,4 +1,4 @@
-<img width="100%" src="assets/stack/hero.svg" alt="Dhyanesh S — Full-stack developer, backend systems, developer tools, applied AI, VIT Vellore">
+<img width="100%" src="assets/stack/hero.svg" alt="Dhyanesh S — Computer Science student at VIT Vellore, interested in backend systems, developer tools and applied AI">
 
 <p align="center">
 <a href="https://github.com/Dhyanesh2603/portfolio">Portfolio</a> ·
