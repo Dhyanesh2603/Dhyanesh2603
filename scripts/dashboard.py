@@ -38,13 +38,13 @@ for n in counts:
     best=max(best,run)
 weekly=[sum(counts[j:j+7]) for j in range(0,len(days),7)]
 weekdays=[sum(n for d,n in days if d.weekday()==i) for i in range(7)]
-ink='#f4f3e9'; cyan='#8ce6da'; coral='#ff806c'; muted='#adc2cb'; rule='#314657'
+ink='#f2eee5'; cyan='#ffc16a'; coral='#88c9ed'; muted='#9aa8b8'; rule='#39414c'
 def text(x,y,s,size=22,color=ink,b=500):
     return f'<text x="{x}" y="{y}" font-family="system-ui,sans-serif" font-weight="{b}" font-size="{size}" fill="{color}">{escape(str(s))}</text>'
 def rect(x,y,w,h,c):
     return f'<rect x="{x}" y="{y}" width="{w:.2f}" height="{h:.2f}" fill="{c}"/>'
 def save(name,h,title,body):
-    svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="{h}" viewBox="0 0 1120 {h}"><title>{escape(title)}</title>'+rect(0,0,1120,h,'#0b121c')+body+'</svg>'
+    svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="{h}" viewBox="0 0 1120 {h}"><title>{escape(title)}</title>'+rect(0,0,1120,h,'#13161b')+body+'</svg>'
     fromstring(svg)
     (root/'assets/orbit'/name).write_text(svg+'\n',encoding='utf8')
 span='  –  '.join(d.strftime('%d %b %Y') for d in [days[0][0],days[-1][0]])
@@ -63,7 +63,7 @@ for i in [0,7,14,21]:
     s+=text(32+26*i,432,days[i*7][0].strftime('%d %b'),18,muted)
 for i,n in enumerate(weekdays):
     h=max(2,135*n/max(weekdays))
-    s+=rect(778+i*45,400-h,26,h,coral if n==max(weekdays) else '#629eaa')+text(782+45*i,432,'MTWTFSS'[i],18,muted)
+    s+=rect(778+i*45,400-h,26,h,coral if n==max(weekdays) else '#669bb8')+text(782+45*i,432,'MTWTFSS'[i],18,muted)
 save('activity.svg',465,'Public GitHub calendar, '+span,s)
 colors=[cyan,coral,'#9caeea','#ecd697','#97b4c7','#d994bd','#617589']
 total=sum(langs.values())
