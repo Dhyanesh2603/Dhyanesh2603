@@ -1,8 +1,4 @@
-<h1 align="center">Dhyanesh S</h1>
-
-<p align="center"><strong>Full-stack developer</strong><br>Backend systems · Developer tools · Applied AI</p>
-
-<p align="center">Computer Science at VIT Vellore</p>
+<img width="100%" src="assets/stack/hero.svg" alt="Dhyanesh S — Full-stack developer, backend systems, developer tools, applied AI, VIT Vellore">
 
 <p align="center">
 <a href="https://github.com/Dhyanesh2603/portfolio">Portfolio</a> ·
