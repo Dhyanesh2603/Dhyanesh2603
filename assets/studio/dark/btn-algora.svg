@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="212" height="46" viewBox="0 0 212 46" fill="none">
-  <title>Launch MyOs — os-onyx.vercel.app</title>
+  <title>Try Algora 3D — algora-engine.vercel</title>
   <defs>
     <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
@@ -13,10 +13,10 @@
   <g clip-path="url(#bclip)">
     <rect x="1" y="1" width="210" height="44" rx="9" fill="#101318"/>
     <rect x="1" y="1" width="210" height="44" rx="9" fill="url(#sheen)"/>
-    <g transform="translate(15, 11)"><rect x="2" y="3" width="20" height="14" rx="2.5" stroke="#D4B483" stroke-width="1.6"/><line x1="8" y1="21" x2="16" y2="21" stroke="#D4B483" stroke-width="1.6" stroke-linecap="round"/><line x1="12" y1="17" x2="12" y2="21" stroke="#D4B483" stroke-width="1.6"/></g>
-    <text x="46" y="20" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F3F5F7">Launch MyOs</text>
-    <text x="46" y="34.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9.5" fill="#636C79">os-onyx.vercel.app</text>
+    <g transform="translate(15, 11)"><rect x="3" y="13" width="4" height="8" rx="1" fill="#D4B483"/><rect x="10" y="7" width="4" height="14" rx="1" fill="#F3F5F7"/><rect x="17" y="3" width="4" height="18" rx="1" fill="#9AA3B0"/></g>
+    <text x="46" y="20" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F3F5F7">Try Algora 3D</text>
+    <text x="46" y="34.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9.5" fill="#636C79">algora-engine.vercel</text>
     <text x="194" y="28" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="12" font-weight="600" fill="#D4B483">↗</text>
   </g>
-  <rect x="1" y="1" width="210" height="44" rx="9" stroke="#323945" stroke-width="1.1" fill="none"/>
+  <rect x="1" y="1" width="210" height="44" rx="9" stroke="#343C48" stroke-width="1.1" fill="none"/>
 </svg>

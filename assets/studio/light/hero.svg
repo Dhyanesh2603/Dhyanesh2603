@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="284" viewBox="0 0 1120 284" fill="none">
+  <title>Dhyanesh S — Systems, Tooling &amp; Interactive Web Engineering</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1120" y2="284" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#D0D7DE" fill-opacity="0.7"/>
+    </pattern>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="1118" height="282" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 48px; font-weight: 700; letter-spacing: -1.4px; fill: #111827; }
+    .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 400; fill: #4B5563; }
+    .pill-txt { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.9px; fill: #4B5563; }
+    .role { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 13px; font-weight: 600; letter-spacing: 0.4px; fill: #111827; opacity: 0; }
+    .term-head { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10.5px; fill: #6E7781; }
+    .term-line { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 11.5px; fill: #4B5563; }
+    .term-hi { fill: #111827; font-weight: 600; }
+    .term-dim { fill: #6E7781; }
+    .term-acc { fill: #9A6B2F; font-weight: 600; }
+
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .beacon { animation: softPulse 2.4s ease-in-out infinite; }
+
+    @keyframes roleCycle {
+      0%, 21% { opacity: 1; transform: translateY(0px); }
+      24%, 96% { opacity: 0; transform: translateY(-5px); }
+      98% { opacity: 0; transform: translateY(5px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    .r1 { animation: roleCycle 12s ease-in-out infinite 0s; }
+    .r2 { animation: roleCycle 12s ease-in-out infinite -9s; }
+    .r3 { animation: roleCycle 12s ease-in-out infinite -6s; }
+    .r4 { animation: roleCycle 12s ease-in-out infinite -3s; }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+  </style>
+
+  <g clip-path="url(#heroClip)">
+    <rect x="0" y="0" width="1120" height="284" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1120" height="284" fill="url(#dotGrid)"/>
+
+    <line x1="0" y1="248" x2="1120" y2="248" stroke="#E5E9EF" stroke-width="1"/>
+    <line x1="636" y1="0" x2="636" y2="248" stroke="#E5E9EF" stroke-width="1"/>
+
+    <!-- LEFT COLUMN -->
+    <g transform="translate(44, 30)">
+      <rect x="0" y="0" width="314" height="25" rx="12.5" fill="#F3F5F8" stroke="#D0D7DE" stroke-width="1"/>
+      <circle cx="15" cy="12.5" r="3.2" fill="#9A6B2F" class="beacon"/>
+      <text x="27" y="16" class="pill-txt">OPEN TO INTERNSHIPS &amp; COLLABORATION</text>
+    </g>
+
+    <text x="44" y="114" class="title">Dhyanesh S</text>
+
+    <g transform="translate(44, 132)">
+      <rect x="0" y="0" width="436" height="32" rx="7" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+      <text x="14" y="20.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#9A6B2F">/</text>
+      <text x="29" y="20.5" class="role r1">SYSTEMS &amp; CAUSAL STORAGE ARCHITECT</text>
+      <text x="29" y="20.5" class="role r2">CODE INTELLIGENCE &amp; AST TOOLING</text>
+      <text x="29" y="20.5" class="role r3">FULL-STACK &amp; BROWSER DESKTOP OS</text>
+      <text x="29" y="20.5" class="role r4">DATA PIPELINES &amp; WORKFLOW AUTOMATION</text>
+      <rect x="417" y="8" width="6" height="16" rx="1" fill="#9A6B2F" class="cursor"/>
+    </g>
+
+    <text x="44" y="194" class="sub">Engineering storage engines, static code-intelligence graphs,</text>
+    <text x="44" y="216" class="sub">and high-framerate interactive developer tools from scratch.</text>
+
+    <!-- RIGHT COLUMN: Minimal Monochrome Console -->
+    <g transform="translate(664, 30)">
+      <rect x="0" y="0" width="416" height="190" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1.2"/>
+      <line x1="0" y1="30" x2="416" y2="30" stroke="#D0D7DE" stroke-width="1"/>
+      <circle cx="16" cy="15" r="3.2" fill="#C4CCD5"/>
+      <circle cx="28" cy="15" r="3.2" fill="#C4CCD5"/>
+      <circle cx="40" cy="15" r="3.2" fill="#C4CCD5"/>
+      <text x="208" y="18.5" text-anchor="middle" class="term-head">dhyanesh — profile</text>
+      <circle cx="398" cy="15" r="2.8" fill="#9A6B2F" class="beacon"/>
+
+      <g transform="translate(20, 56)">
+        <text x="0" y="0" class="term-line"><tspan class="term-acc">$</tspan> <tspan class="term-hi">whoami</tspan> <tspan class="term-dim">--summary</tspan></text>
+        <text x="0" y="24" class="term-line"><tspan class="term-dim">school  </tspan><tspan class="term-hi">CS · VIT Vellore</tspan></text>
+        <text x="0" y="46" class="term-line"><tspan class="term-dim">work    </tspan>MAA Business Solutions</text>
+        <text x="0" y="68" class="term-line"><tspan class="term-dim">stack   </tspan><tspan class="term-hi">Rust · Python · TypeScript · React 19</tspan></text>
+        <text x="0" y="90" class="term-line"><tspan class="term-dim">focus   </tspan>Storage Engines · AST Graphs · Web OS</text>
+        <text x="0" y="114" class="term-line"><tspan class="term-dim">output  </tspan><tspan class="term-acc">685</tspan> contribs/yr · <tspan class="term-hi">12</tspan> public repos <tspan fill="#9A6B2F" class="cursor">_</tspan></text>
+      </g>
+    </g>
+
+    <text x="44" y="269" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" fill="#6E7781" letter-spacing="0.8">GITHUB.COM/DHYANESH2603</text>
+    <text x="1080" y="269" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" fill="#6E7781" letter-spacing="0.8">UTC+5:30 · BUILDING FROM FIRST PRINCIPLES</text>
+  </g>
+
+  <rect x="1" y="1" width="1118" height="282" rx="14" stroke="#D0D7DE" stroke-width="1.2" fill="none"/>
+</svg>

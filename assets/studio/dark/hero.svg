@@ -6,7 +6,7 @@
       <stop offset="100%" stop-color="#11151B"/>
     </linearGradient>
     <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#2A303A" fill-opacity="0.6"/>
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#2A303A" fill-opacity="0.7"/>
     </pattern>
     <clipPath id="heroClip">
       <rect x="1" y="1" width="1118" height="282" rx="14"/>
@@ -16,7 +16,6 @@
     .title { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 48px; font-weight: 700; letter-spacing: -1.4px; fill: #F3F5F7; }
     .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 400; fill: #9AA3B0; }
     .pill-txt { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 600; letter-spacing: 0.9px; fill: #9AA3B0; }
-    .chip-txt { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 500; fill: #9AA3B0; }
     .role { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 13px; font-weight: 600; letter-spacing: 0.4px; fill: #F3F5F7; opacity: 0; }
     .term-head { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10.5px; fill: #636C79; }
     .term-line { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 11.5px; fill: #9AA3B0; }
@@ -52,11 +51,10 @@
     <rect x="0" y="0" width="1120" height="284" fill="url(#bgGrad)"/>
     <rect x="0" y="0" width="1120" height="284" fill="url(#dotGrid)"/>
 
-    <!-- Architectural hairline rules -->
     <line x1="0" y1="248" x2="1120" y2="248" stroke="#1B2028" stroke-width="1"/>
     <line x1="636" y1="0" x2="636" y2="248" stroke="#1B2028" stroke-width="1"/>
 
-    <!-- LEFT COLUMN: Identity -->
+    <!-- LEFT COLUMN -->
     <g transform="translate(44, 30)">
       <rect x="0" y="0" width="314" height="25" rx="12.5" fill="#14181F" stroke="#22272F" stroke-width="1"/>
       <circle cx="15" cy="12.5" r="3.2" fill="#D4B483" class="beacon"/>
@@ -65,7 +63,6 @@
 
     <text x="44" y="114" class="title">Dhyanesh S</text>
 
-    <!-- Cycling Role Strip -->
     <g transform="translate(44, 132)">
       <rect x="0" y="0" width="436" height="32" rx="7" fill="#13171E" stroke="#22272F" stroke-width="1"/>
       <text x="14" y="20.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="12" font-weight="700" fill="#D4B483">/</text>
@@ -79,7 +76,7 @@
     <text x="44" y="194" class="sub">Engineering storage engines, static code-intelligence graphs,</text>
     <text x="44" y="216" class="sub">and high-framerate interactive developer tools from scratch.</text>
 
-    <!-- RIGHT COLUMN: Minimal Monochrome Console (No Diagram) -->
+    <!-- RIGHT COLUMN: Minimal Monochrome Console -->
     <g transform="translate(664, 30)">
       <rect x="0" y="0" width="416" height="190" rx="10" fill="#0D1015" stroke="#22272F" stroke-width="1.2"/>
       <line x1="0" y1="30" x2="416" y2="30" stroke="#22272F" stroke-width="1"/>
@@ -99,7 +96,6 @@
       </g>
     </g>
 
-    <!-- Bottom hairline bar metadata -->
     <text x="44" y="269" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" fill="#636C79" letter-spacing="0.8">GITHUB.COM/DHYANESH2603</text>
     <text x="1080" y="269" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" fill="#636C79" letter-spacing="0.8">UTC+5:30 · BUILDING FROM FIRST PRINCIPLES</text>
   </g>

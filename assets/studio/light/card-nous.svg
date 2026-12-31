@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="240" viewBox="0 0 548 240" fill="none">
+  <title>Nous — CODE INTELLIGENCE</title>
+  <defs>
+    <clipPath id="cardClip"><rect x="1" y="1" width="546" height="238" rx="12"/></clipPath>
+    
+  </defs>
+  <style>
+    .ctitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.5px; fill: #111827; }
+    .cdesc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #4B5563; }
+    .ctag { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.9px; fill: #4B5563; }
+    .ccta { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 0.6px; fill: #111827; }
+    
+    @keyframes sweepX { 0% { transform: translateX(0px); opacity: 0; } 15% { opacity: 0.55; } 85% { opacity: 0.55; } 100% { transform: translateX(194px); opacity: 0; } }
+    .radar { animation: sweepX 3.8s linear infinite; }
+    @keyframes blast1 { 0%,100% { stroke: #B8C1CC; } 30% { stroke: #9A6B2F; } }
+    @keyframes blast2 { 0%,20%,100% { stroke: #C5CDD7; } 55% { stroke: #111827; } }
+    @keyframes blast3 { 0%,45%,100% { stroke: #D0D7DE; } 80% { stroke: #9A6B2F; } }
+    .b1 { animation: blast1 3.2s ease-in-out infinite; }
+    .b2 { animation: blast2 3.2s ease-in-out infinite; }
+    .b3 { animation: blast3 3.2s ease-in-out infinite; }
+    
+  </style>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="548" height="240" fill="#FFFFFF"/>
+
+    <g>
+      <circle cx="28" cy="34" r="3" fill="#6E7781"/>
+      <text x="38" y="37.5" class="ctag">CODE INTELLIGENCE</text>
+
+      <text x="24" y="80" class="ctitle">Nous</text>
+      <text x="24" y="110" class="cdesc">Static AST analysis &amp; dependency graph</text>
+      <text x="24" y="131" class="cdesc">platform mapping change blast radius.</text>
+
+      <rect x="24" y="156" width="60" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="54.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">Python</text><rect x="91" y="156" width="67" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="124.5" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">FastAPI</text><rect x="165" y="156" width="74" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="202.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">React 19</text>
+
+      <text x="24" y="212" class="ccta">EXPLORE REPOSITORY ↗</text>
+    </g>
+
+    <g transform="translate(304, 22)">
+      <rect x="0" y="0" width="220" height="196" rx="9" fill="#F6F8FA" stroke="#E1E6EC" stroke-width="1"/>
+      
+      <text x="14" y="22" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#6E7781" letter-spacing="0.9">AST IMPACT BLAST RADIUS</text>
+      <rect x="12" y="34" width="1.5" height="136" fill="#9A6B2F" class="radar"/>
+
+      <path d="M 148 104 L 128 104" stroke="#9AA4B2" stroke-width="1.5" class="b2"/>
+      <path d="M 76 104 C 69 104, 69 63, 66 63" stroke="#BCC4CF" stroke-width="1.4" fill="none" class="b3"/>
+      <path d="M 76 104 C 69 104, 69 143, 66 143" stroke="#BCC4CF" stroke-width="1.4" fill="none" class="b3"/>
+
+      <rect x="148" y="88" width="58" height="32" rx="6" fill="#FFFFFF" stroke="#9A6B2F" stroke-width="1.4" class="b1"/>
+      <text x="177" y="107" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" font-weight="600" fill="#111827">money.ts</text>
+
+      <rect x="76" y="88" width="52" height="32" rx="6" fill="#FFFFFF" stroke="#8C96A5" stroke-width="1.3" class="b2"/>
+      <text x="102" y="107" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" font-weight="500" fill="#4B5563">cart.ts</text>
+
+      <rect x="12" y="48" width="54" height="30" rx="6" fill="#FFFFFF" stroke="#C5CDD7" stroke-width="1.2" class="b3"/>
+      <text x="39" y="66" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8" font-weight="500" fill="#4B5563">checkout</text>
+
+      <rect x="12" y="128" width="54" height="30" rx="6" fill="#FFFFFF" stroke="#C5CDD7" stroke-width="1.2" class="b3"/>
+      <text x="39" y="146" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8" font-weight="500" fill="#4B5563">receipt</text>
+
+      <text x="14" y="182" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#6E7781">3 impacted nodes traced</text>
+    
+    </g>
+  </g>
+  <rect x="1" y="1" width="546" height="238" rx="12" stroke="#D0D7DE" stroke-width="1.1" fill="none"/>
+</svg>

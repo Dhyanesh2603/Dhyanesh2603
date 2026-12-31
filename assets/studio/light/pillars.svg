@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="162" viewBox="0 0 1120 162" fill="none">
+  <title>Engineering Focus Pillars — Dhyanesh S</title>
+  <style>
+    .num { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 1px; fill: #9A6B2F; }
+    .hdr { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 16.5px; font-weight: 700; fill: #111827; }
+    .body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 13px; fill: #4B5563; }
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes pulseOp { 0%,100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .rot { transform-box: fill-box; transform-origin: center; animation: spinSlow 18s linear infinite; }
+    .po1 { animation: pulseOp 3.2s ease-in-out infinite 0s; }
+    .po2 { animation: pulseOp 3.2s ease-in-out infinite -1.1s; }
+    .po3 { animation: pulseOp 3.2s ease-in-out infinite -2.2s; }
+  </style>
+
+  <g transform="translate(0, 0)">
+    <rect x="1" y="1" width="358" height="160" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.1"/>
+    <g transform="translate(300, 24)">
+      <circle cx="18" cy="18" r="15" stroke="#9AA4B2" stroke-width="1.2" stroke-dasharray="5 4" class="rot"/>
+      <circle cx="18" cy="18" r="4" fill="#111827" class="po1"/>
+    </g>
+    <text x="24" y="34" class="num">01 / SYSTEMS</text>
+    <text x="24" y="64" class="hdr">Storage &amp; Distributed Backends</text>
+    <text x="24" y="92" class="body">Immutable assertions, SHA-256 CAS</text>
+    <text x="24" y="112" class="body">deduplication, Redis leases &amp; Postgres locks.</text>
+    <text x="24" y="140" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" fill="#6E7781">Axiom · Vaultix · Praxis</text>
+  </g>
+
+  <g transform="translate(380, 0)">
+    <rect x="1" y="1" width="358" height="160" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.1"/>
+    <g transform="translate(300, 24)">
+      <rect x="4" y="4" width="28" height="28" rx="6" stroke="#9AA4B2" stroke-width="1.2" class="rot"/>
+      <circle cx="18" cy="18" r="4" fill="#9A6B2F" class="po2"/>
+    </g>
+    <text x="24" y="34" class="num">02 / TOOLING</text>
+    <text x="24" y="64" class="hdr">Code Intelligence &amp; Automation</text>
+    <text x="24" y="92" class="body">Tree-sitter AST parsing, dependency graphs,</text>
+    <text x="24" y="112" class="body">and production data pipelines at MAA.</text>
+    <text x="24" y="140" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" fill="#6E7781">Nous · Data Pipelines · AST</text>
+  </g>
+
+  <g transform="translate(760, 0)">
+    <rect x="1" y="1" width="358" height="160" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.1"/>
+    <g transform="translate(300, 24)">
+      <polygon points="18,2 32,10 32,26 18,34 4,26 4,10" stroke="#9AA4B2" stroke-width="1.2" class="rot"/>
+      <circle cx="18" cy="18" r="4" fill="#111827" class="po3"/>
+    </g>
+    <text x="24" y="34" class="num">03 / INTERACTIVE</text>
+    <text x="24" y="64" class="hdr">60fps Engines &amp; Web Platforms</text>
+    <text x="24" y="92" class="body">Browser OS interfaces, Three.js algorithm</text>
+    <text x="24" y="112" class="body">visualizers &amp; real-time WebRTC arenas.</text>
+    <text x="24" y="140" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" fill="#6E7781">MyOs · Algora · MockForge</text>
+  </g>
+</svg>

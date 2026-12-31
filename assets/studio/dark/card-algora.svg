@@ -17,7 +17,6 @@
   <g clip-path="url(#cardClip)">
     <rect x="0" y="0" width="548" height="240" fill="#101318"/>
 
-    <!-- Left Editorial Info -->
     <g>
       <circle cx="28" cy="34" r="3" fill="#D4B483"/>
       <text x="38" y="37.5" class="ctag">LIVE 3D ENGINE</text>
@@ -26,12 +25,11 @@
       <text x="24" y="110" class="cdesc">Interactive visualizer for 57 CS algorithms</text>
       <text x="24" y="131" class="cdesc">with 60fps SVG, Three.js &amp; 5-lang sync.</text>
 
-      <rect x="24" y="156" width="88" height="22" rx="5" fill="#151920" stroke="#22272F" stroke-width="1"/><text x="68.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#9AA3B0">TypeScript</text><rect x="119" y="156" width="74" height="22" rx="5" fill="#151920" stroke="#22272F" stroke-width="1"/><text x="156.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#9AA3B0">Three.js</text><rect x="200" y="156" width="81" height="22" rx="5" fill="#151920" stroke="#22272F" stroke-width="1"/><text x="240.5" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#9AA3B0">60fps SVG</text>
+      <rect x="24" y="156" width="88" height="22" rx="5" fill="#13171E" stroke="#22272F" stroke-width="1"/><text x="68.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#9AA3B0">TypeScript</text><rect x="119" y="156" width="74" height="22" rx="5" fill="#13171E" stroke="#22272F" stroke-width="1"/><text x="156.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#9AA3B0">Three.js</text><rect x="200" y="156" width="81" height="22" rx="5" fill="#13171E" stroke="#22272F" stroke-width="1"/><text x="240.5" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#9AA3B0">60fps SVG</text>
 
       <text x="24" y="212" class="ccta">LAUNCH VISUALIZER ↗</text>
     </g>
 
-    <!-- Right Architectural Animation Stage -->
     <g transform="translate(304, 22)">
       <rect x="0" y="0" width="220" height="196" rx="9" fill="#0C0F13" stroke="#1E232B" stroke-width="1"/>
       

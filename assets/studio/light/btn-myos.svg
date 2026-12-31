@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="46" viewBox="0 0 212 46" fill="none">
+  <title>Launch MyOs — os-onyx.vercel.app</title>
+  <defs>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111827" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#111827" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#111827" stop-opacity="0"/>
+      <animate attributeName="x1" values="-120%;220%" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="-20%;320%" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="bclip"><rect x="1" y="1" width="210" height="44" rx="9"/></clipPath>
+  </defs>
+  <g clip-path="url(#bclip)">
+    <rect x="1" y="1" width="210" height="44" rx="9" fill="#FFFFFF"/>
+    <rect x="1" y="1" width="210" height="44" rx="9" fill="url(#sheen)"/>
+    <g transform="translate(15, 11)"><rect x="2" y="3" width="20" height="14" rx="2.5" stroke="#9A6B2F" stroke-width="1.6"/><line x1="8" y1="21" x2="16" y2="21" stroke="#9A6B2F" stroke-width="1.6" stroke-linecap="round"/><line x1="12" y1="17" x2="12" y2="21" stroke="#9A6B2F" stroke-width="1.6"/></g>
+    <text x="46" y="20" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#111827">Launch MyOs</text>
+    <text x="46" y="34.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9.5" fill="#6E7781">os-onyx.vercel.app</text>
+    <text x="194" y="28" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="12" font-weight="600" fill="#9A6B2F">↗</text>
+  </g>
+  <rect x="1" y="1" width="210" height="44" rx="9" stroke="#9AA4B2" stroke-width="1.1" fill="none"/>
+</svg>

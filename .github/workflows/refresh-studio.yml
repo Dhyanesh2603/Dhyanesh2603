@@ -30,8 +30,8 @@ jobs:
           git config user.name "Dhyanesh2603"
           git config user.email "dhyanesh263@gmail.com"
           if [ -n "$(git status --porcelain assets/studio)" ]; then
-            git add assets/studio/hero.svg assets/studio/telemetry.svg assets/studio/contrib-snake.svg
-            git commit -m "chore(studio): refresh live GitHub telemetry & snake"
+            git add assets/studio/dark/hero.svg assets/studio/dark/telemetry.svg assets/studio/dark/contrib-snake.svg assets/studio/light/hero.svg assets/studio/light/telemetry.svg assets/studio/light/contrib-snake.svg
+            git commit -m "chore(studio): refresh live GitHub telemetry & matrix"
             git push
           else
             echo "No telemetry changes to commit."

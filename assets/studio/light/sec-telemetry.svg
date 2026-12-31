@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="34" viewBox="0 0 1120 34" fill="none">
+  <title>ACTIVITY &amp; TELEMETRY</title>
+  <text x="0" y="21" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="11" font-weight="700" fill="#9A6B2F">04</text>
+  <text x="28" y="21" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#111827">ACTIVITY &amp; TELEMETRY</text>
+  <line x1="228" y1="17" x2="989" y2="17" stroke="#D0D7DE" stroke-width="1"/>
+  <text x="1120" y="20.5" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" letter-spacing="0.6" fill="#6E7781">AUTO-SYNCED DAILY</text>
+</svg>

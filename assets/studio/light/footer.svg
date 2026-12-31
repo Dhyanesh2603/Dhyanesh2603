@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="98" viewBox="0 0 1120 98" fill="none">
+  <title>Dhyanesh S — Open to Engineering Roles &amp; Collaboration</title>
+  <defs>
+    <clipPath id="fclip"><rect x="1" y="1" width="1118" height="96" rx="12"/></clipPath>
+  </defs>
+  <style>
+    @keyframes waveSlide {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-280px); }
+    }
+    .w1 { animation: waveSlide 12s linear infinite; }
+    .w2 { animation: waveSlide 16s linear infinite reverse; }
+  </style>
+  <g clip-path="url(#fclip)">
+    <rect x="0" y="0" width="1120" height="98" fill="#FFFFFF"/>
+    <path class="w1" d="M 0 70 Q 70 54, 140 70 T 280 70 T 420 70 T 560 70 T 700 70 T 840 70 T 980 70 T 1120 70 T 1260 70 T 1400 70" stroke="#D0D7DE" stroke-width="1.3" fill="none"/>
+    <path class="w2" d="M 0 76 Q 70 88, 140 76 T 280 76 T 420 76 T 560 76 T 700 76 T 840 76 T 980 76 T 1120 76 T 1260 76 T 1400 76" stroke="#9A6B2F" stroke-opacity="0.35" stroke-width="1.1" fill="none"/>
+    <text x="560" y="40" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#111827">Open to engineering internships, ambitious systems, and open-source collaboration.</text>
+    <text x="560" y="61" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="1.1" fill="#6E7781">DHYANESH S · DHYANESH263@GMAIL.COM</text>
+  </g>
+  <rect x="1" y="1" width="1118" height="96" rx="12" stroke="#D0D7DE" stroke-width="1.1" fill="none"/>
+</svg>

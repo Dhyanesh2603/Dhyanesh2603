@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="240" viewBox="0 0 548 240" fill="none">
+  <title>MockForge — AI ARENA · WEBRTC</title>
+  <defs>
+    <clipPath id="cardClip"><rect x="1" y="1" width="546" height="238" rx="12"/></clipPath>
+    
+  </defs>
+  <style>
+    .ctitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.5px; fill: #111827; }
+    .cdesc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #4B5563; }
+    .ctag { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.9px; fill: #4B5563; }
+    .ccta { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 0.6px; fill: #111827; }
+    
+    @keyframes typeW { 0%,100% { width: 22px; } 50% { width: 56px; } }
+    @keyframes typeW2 { 0%,100% { width: 48px; } 50% { width: 26px; } }
+    @keyframes ping { 0% { r: 3.5; opacity: 0.75; } 100% { r: 14; opacity: 0; } }
+    .tw1 { animation: typeW 2.8s ease-in-out infinite; }
+    .tw2 { animation: typeW2 2.4s ease-in-out infinite; }
+    .mping { animation: ping 2.0s ease-out infinite; }
+    
+  </style>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="548" height="240" fill="#FFFFFF"/>
+
+    <g>
+      <circle cx="28" cy="34" r="3" fill="#6E7781"/>
+      <text x="38" y="37.5" class="ctag">AI ARENA · WEBRTC</text>
+
+      <text x="24" y="80" class="ctitle">MockForge</text>
+      <text x="24" y="110" class="cdesc">AI technical interview simulator, code</text>
+      <text x="24" y="131" class="cdesc">sandbox &amp; real-time multiplayer arena.</text>
+
+      <rect x="24" y="156" width="88" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="68.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">JavaScript</text><rect x="119" y="156" width="53" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="145.5" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">React</text><rect x="179" y="156" width="60" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="209.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">WebRTC</text>
+
+      <text x="24" y="212" class="ccta">EXPLORE REPOSITORY ↗</text>
+    </g>
+
+    <g transform="translate(304, 22)">
+      <rect x="0" y="0" width="220" height="196" rx="9" fill="#F6F8FA" stroke="#E1E6EC" stroke-width="1"/>
+      
+      <text x="14" y="22" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#6E7781" letter-spacing="0.9">MULTIPLAYER CODE ARENA</text>
+
+      <rect x="14" y="38" width="84" height="114" rx="7" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.1"/>
+      <text x="22" y="53" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8" font-weight="600" fill="#111827">P1 · DEV</text>
+      <rect x="22" y="64" width="54" height="4.5" rx="1.5" fill="#8C96A5"/>
+      <rect x="22" y="76" width="38" height="4.5" rx="1.5" fill="#9A6B2F" class="tw1"/>
+      <rect x="22" y="88" width="60" height="4.5" rx="1.5" fill="#BCC4CF"/>
+      <rect x="22" y="100" width="44" height="4.5" rx="1.5" fill="#3E4652" class="tw2"/>
+      <rect x="22" y="112" width="50" height="4.5" rx="1.5" fill="#BCC4CF"/>
+      <text x="22" y="140" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8" fill="#4B5563">PASS 12/12</text>
+
+      <rect x="122" y="38" width="84" height="114" rx="7" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.1"/>
+      <text x="130" y="53" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8" font-weight="600" fill="#111827">P2 · AI</text>
+      <rect x="130" y="64" width="48" height="4.5" rx="1.5" fill="#8C96A5"/>
+      <rect x="130" y="76" width="52" height="4.5" rx="1.5" fill="#1F2937" class="tw2"/>
+      <rect x="130" y="88" width="40" height="4.5" rx="1.5" fill="#BCC4CF"/>
+      <rect x="130" y="100" width="56" height="4.5" rx="1.5" fill="#9A6B2F" class="tw1"/>
+      <rect x="130" y="112" width="44" height="4.5" rx="1.5" fill="#BCC4CF"/>
+      <text x="130" y="140" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8" fill="#4B5563">SYNC 18ms</text>
+
+      <circle cx="110" cy="95" r="3.5" fill="none" stroke="#9A6B2F" stroke-width="1.2" class="mping"/>
+      <circle cx="110" cy="95" r="4" fill="#9A6B2F"/>
+
+      <text x="14" y="182" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#6E7781">WebRTC + Socket.IO Live</text>
+    
+    </g>
+  </g>
+  <rect x="1" y="1" width="546" height="238" rx="12" stroke="#D0D7DE" stroke-width="1.1" fill="none"/>
+</svg>

@@ -12,11 +12,10 @@
     .po3 { animation: pulseOp 3.2s ease-in-out infinite -2.2s; }
   </style>
 
-  <!-- Pillar 1 -->
   <g transform="translate(0, 0)">
     <rect x="1" y="1" width="358" height="160" rx="12" fill="#101318" stroke="#22272F" stroke-width="1.1"/>
     <g transform="translate(300, 24)">
-      <circle cx="18" cy="18" r="15" stroke="#38404D" stroke-width="1.2" stroke-dasharray="5 4" class="rot"/>
+      <circle cx="18" cy="18" r="15" stroke="#343C48" stroke-width="1.2" stroke-dasharray="5 4" class="rot"/>
       <circle cx="18" cy="18" r="4" fill="#F3F5F7" class="po1"/>
     </g>
     <text x="24" y="34" class="num">01 / SYSTEMS</text>
@@ -26,11 +25,10 @@
     <text x="24" y="140" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" fill="#636C79">Axiom · Vaultix · Praxis</text>
   </g>
 
-  <!-- Pillar 2 -->
   <g transform="translate(380, 0)">
     <rect x="1" y="1" width="358" height="160" rx="12" fill="#101318" stroke="#22272F" stroke-width="1.1"/>
     <g transform="translate(300, 24)">
-      <rect x="4" y="4" width="28" height="28" rx="6" stroke="#38404D" stroke-width="1.2" class="rot"/>
+      <rect x="4" y="4" width="28" height="28" rx="6" stroke="#343C48" stroke-width="1.2" class="rot"/>
       <circle cx="18" cy="18" r="4" fill="#D4B483" class="po2"/>
     </g>
     <text x="24" y="34" class="num">02 / TOOLING</text>
@@ -40,11 +38,10 @@
     <text x="24" y="140" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" fill="#636C79">Nous · Data Pipelines · AST</text>
   </g>
 
-  <!-- Pillar 3 -->
   <g transform="translate(760, 0)">
     <rect x="1" y="1" width="358" height="160" rx="12" fill="#101318" stroke="#22272F" stroke-width="1.1"/>
     <g transform="translate(300, 24)">
-      <polygon points="18,2 32,10 32,26 18,34 4,26 4,10" stroke="#38404D" stroke-width="1.2" class="rot"/>
+      <polygon points="18,2 32,10 32,26 18,34 4,26 4,10" stroke="#343C48" stroke-width="1.2" class="rot"/>
       <circle cx="18" cy="18" r="4" fill="#F3F5F7" class="po3"/>
     </g>
     <text x="24" y="34" class="num">03 / INTERACTIVE</text>

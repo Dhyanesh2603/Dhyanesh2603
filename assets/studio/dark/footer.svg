@@ -14,7 +14,7 @@
   <g clip-path="url(#fclip)">
     <rect x="0" y="0" width="1120" height="98" fill="#101318"/>
     <path class="w1" d="M 0 70 Q 70 54, 140 70 T 280 70 T 420 70 T 560 70 T 700 70 T 840 70 T 980 70 T 1120 70 T 1260 70 T 1400 70" stroke="#2C333F" stroke-width="1.3" fill="none"/>
-    <path class="w2" d="M 0 76 Q 70 88, 140 76 T 280 76 T 420 76 T 560 76 T 700 76 T 840 76 T 980 76 T 1120 76 T 1260 76 T 1400 76" stroke="#D4B483" stroke-opacity="0.32" stroke-width="1.1" fill="none"/>
+    <path class="w2" d="M 0 76 Q 70 88, 140 76 T 280 76 T 420 76 T 560 76 T 700 76 T 840 76 T 980 76 T 1120 76 T 1260 76 T 1400 76" stroke="#D4B483" stroke-opacity="0.35" stroke-width="1.1" fill="none"/>
     <text x="560" y="40" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F3F5F7">Open to engineering internships, ambitious systems, and open-source collaboration.</text>
     <text x="560" y="61" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="1.1" fill="#636C79">DHYANESH S · DHYANESH263@GMAIL.COM</text>
   </g>

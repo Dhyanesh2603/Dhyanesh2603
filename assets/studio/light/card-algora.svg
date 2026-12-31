@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="240" viewBox="0 0 548 240" fill="none">
+  <title>Algora — LIVE 3D ENGINE</title>
+  <defs>
+    <clipPath id="cardClip"><rect x="1" y="1" width="546" height="238" rx="12"/></clipPath>
+    
+  </defs>
+  <style>
+    .ctitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.5px; fill: #111827; }
+    .cdesc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #4B5563; }
+    .ctag { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.9px; fill: #4B5563; }
+    .ccta { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 0.6px; fill: #9A6B2F; }
+    
+    @keyframes scanBar { 0% { transform: translateX(0px); } 100% { transform: translateX(154px); } }
+    .sbar { animation: scanBar 3.0s steps(8) infinite; }
+    
+  </style>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="548" height="240" fill="#FFFFFF"/>
+
+    <g>
+      <circle cx="28" cy="34" r="3" fill="#9A6B2F"/>
+      <text x="38" y="37.5" class="ctag">LIVE 3D ENGINE</text>
+
+      <text x="24" y="80" class="ctitle">Algora</text>
+      <text x="24" y="110" class="cdesc">Interactive visualizer for 57 CS algorithms</text>
+      <text x="24" y="131" class="cdesc">with 60fps SVG, Three.js &amp; 5-lang sync.</text>
+
+      <rect x="24" y="156" width="88" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="68.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">TypeScript</text><rect x="119" y="156" width="74" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="156.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">Three.js</text><rect x="200" y="156" width="81" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="240.5" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">60fps SVG</text>
+
+      <text x="24" y="212" class="ccta">LAUNCH VISUALIZER ↗</text>
+    </g>
+
+    <g transform="translate(304, 22)">
+      <rect x="0" y="0" width="220" height="196" rx="9" fill="#F6F8FA" stroke="#E1E6EC" stroke-width="1"/>
+      
+      <text x="14" y="22" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#6E7781" letter-spacing="0.9">57 ALGORITHMS · 2D + 3D</text>
+      <line x1="14" y1="54" x2="206" y2="54" stroke="#E6EBF1" stroke-width="1"/>
+      <line x1="14" y1="88" x2="206" y2="88" stroke="#E6EBF1" stroke-width="1"/>
+      <line x1="14" y1="122" x2="206" y2="122" stroke="#E6EBF1" stroke-width="1"/>
+      <line x1="14" y1="154" x2="206" y2="154" stroke="#CBD2DA" stroke-width="1"/>
+
+      <rect x="20" y="42" width="18" height="112" rx="2.5" fill="#111827" fill-opacity="0.07" class="sbar"/>
+      <rect x="22" y="112" width="14" height="42" rx="2.5" fill="#BCC4CF"><animate attributeName="height" values="42;84;42" dur="2.6s" repeatCount="indefinite"/><animate attributeName="y" values="112;70;112" dur="2.6s" repeatCount="indefinite"/></rect><rect x="44" y="64" width="14" height="90" rx="2.5" fill="#8C96A5"><animate attributeName="height" values="90;34;90" dur="2.2s" repeatCount="indefinite"/><animate attributeName="y" values="64;120;64" dur="2.2s" repeatCount="indefinite"/></rect><rect x="66" y="90" width="14" height="64" rx="2.5" fill="#646E7C"><animate attributeName="height" values="64;98;64" dur="2.9s" repeatCount="indefinite"/><animate attributeName="y" values="90;56;90" dur="2.9s" repeatCount="indefinite"/></rect><rect x="88" y="124" width="14" height="30" rx="2.5" fill="#BCC4CF"><animate attributeName="height" values="30;74;30" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="124;80;124" dur="2.4s" repeatCount="indefinite"/></rect><rect x="110" y="70" width="14" height="84" rx="2.5" fill="#9A6B2F"><animate attributeName="height" values="84;48;84" dur="2.7s" repeatCount="indefinite"/><animate attributeName="y" values="70;106;70" dur="2.7s" repeatCount="indefinite"/></rect><rect x="132" y="96" width="14" height="58" rx="2.5" fill="#3E4652"><animate attributeName="height" values="58;94;58" dur="2.3s" repeatCount="indefinite"/><animate attributeName="y" values="96;60;96" dur="2.3s" repeatCount="indefinite"/></rect><rect x="154" y="62" width="14" height="92" rx="2.5" fill="#1F2937"><animate attributeName="height" values="92;38;92" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="62;116;62" dur="2.8s" repeatCount="indefinite"/></rect><rect x="176" y="114" width="14" height="40" rx="2.5" fill="#8C96A5"><animate attributeName="height" values="40;80;40" dur="2.5s" repeatCount="indefinite"/><animate attributeName="y" values="114;74;114" dur="2.5s" repeatCount="indefinite"/></rect>
+
+      <text x="14" y="182" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#9A6B2F">algora-engine.vercel.app</text>
+    
+    </g>
+  </g>
+  <rect x="1" y="1" width="546" height="238" rx="12" stroke="#D0D7DE" stroke-width="1.1" fill="none"/>
+</svg>

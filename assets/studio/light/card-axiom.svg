@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="240" viewBox="0 0 548 240" fill="none">
+  <title>Axiom — STORAGE ENGINE</title>
+  <defs>
+    <clipPath id="cardClip"><rect x="1" y="1" width="546" height="238" rx="12"/></clipPath>
+    
+    <path id="axSup" d="M 38 66 L 108 66 L 178 66"/>
+    <path id="axCau" d="M 38 134 C 76 134, 82 66, 108 66 C 140 66, 145 134, 178 134"/>
+    
+  </defs>
+  <style>
+    .ctitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.5px; fill: #111827; }
+    .cdesc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #4B5563; }
+    .ctag { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.9px; fill: #4B5563; }
+    .ccta { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 0.6px; fill: #111827; }
+    
+    @keyframes axPulse { 0%,100% { stroke: #BCC4CF; } 50% { stroke: #4B5563; } }
+    .axn { animation: axPulse 3.2s ease-in-out infinite; }
+    
+  </style>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="548" height="240" fill="#FFFFFF"/>
+
+    <g>
+      <circle cx="28" cy="34" r="3" fill="#6E7781"/>
+      <text x="38" y="37.5" class="ctag">STORAGE ENGINE</text>
+
+      <text x="24" y="80" class="ctitle">Axiom</text>
+      <text x="24" y="110" class="cdesc">Causal hyper-fabric database built in</text>
+      <text x="24" y="131" class="cdesc">Rust with immutable dual-history facts.</text>
+
+      <rect x="24" y="156" width="50" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="49.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">Rust</text><rect x="81" y="156" width="53" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="107.5" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">BTree</text><rect x="141" y="156" width="88" height="22" rx="5" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/><text x="185.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#4B5563">Causal DAG</text>
+
+      <text x="24" y="212" class="ccta">EXPLORE REPOSITORY ↗</text>
+    </g>
+
+    <g transform="translate(304, 22)">
+      <rect x="0" y="0" width="220" height="196" rx="9" fill="#F6F8FA" stroke="#E1E6EC" stroke-width="1"/>
+      
+      <text x="14" y="22" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#6E7781" letter-spacing="0.9">CAUSAL HYPER-FABRIC</text>
+      <use href="#axSup" stroke="#9AA4B2" stroke-width="1.8" fill="none"/>
+      <use href="#axCau" stroke="#BCC4CF" stroke-width="1.4" stroke-dasharray="4 3" fill="none"/>
+
+      <circle r="3.5" fill="#9A6B2F"><animateMotion dur="2.8s" repeatCount="indefinite" begin="-0.7s"><mpath href="#axSup"/></animateMotion></circle>
+      <circle r="3" fill="#111827"><animateMotion dur="3.6s" repeatCount="indefinite" begin="-1.5s"><mpath href="#axCau"/></animateMotion></circle>
+
+      <circle cx="38" cy="66" r="14" fill="#FFFFFF" stroke="#8C96A5" stroke-width="1.4" class="axn"/>
+      <text x="38" y="70" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="600" fill="#111827">A1</text>
+
+      <circle cx="108" cy="66" r="16" fill="#FFFFFF" stroke="#9A6B2F" stroke-width="1.6"/>
+      <text x="108" y="70" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700" fill="#111827">A2</text>
+
+      <circle cx="178" cy="66" r="14" fill="#FFFFFF" stroke="#8C96A5" stroke-width="1.4" class="axn"/>
+      <text x="178" y="70" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="600" fill="#111827">A3</text>
+
+      <circle cx="38" cy="134" r="13" fill="#FFFFFF" stroke="#C5CDD7" stroke-width="1.3"/>
+      <text x="38" y="138" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9" font-weight="600" fill="#4B5563">E0</text>
+
+      <circle cx="178" cy="134" r="13" fill="#FFFFFF" stroke="#C5CDD7" stroke-width="1.3"/>
+      <text x="178" y="138" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9" font-weight="600" fill="#4B5563">E1</text>
+
+      <line x1="16" y1="176" x2="32" y2="176" stroke="#9A6B2F" stroke-width="1.8"/>
+      <text x="38" y="179" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#6E7781">supersedes</text>
+      <line x1="114" y1="176" x2="130" y2="176" stroke="#4B5563" stroke-width="1.4" stroke-dasharray="3 2"/>
+      <text x="136" y="179" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#6E7781">causes</text>
+    
+    </g>
+  </g>
+  <rect x="1" y="1" width="546" height="238" rx="12" stroke="#D0D7DE" stroke-width="1.1" fill="none"/>
+</svg>
