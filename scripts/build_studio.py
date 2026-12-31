@@ -127,41 +127,36 @@ def load_brand_icons() -> dict[str, dict[str, str]]:
 
 
 # ---------------------------------------------------------------------------
-# 1. ARCHITECTURAL HERO BANNER (1120 x 352)
+# 1. ARCHITECTURAL HERO BANNER (1120 x 284) — Clean Editorial + Minimal Console
 # ---------------------------------------------------------------------------
 def build_hero(stats: dict) -> str:
     total_contribs = stats["total_contribs"]
     public_repos = stats["public_repos"]
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="352" viewBox="0 0 1120 352" fill="none">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="284" viewBox="0 0 1120 284" fill="none">
   <title>Dhyanesh S — Systems, Tooling &amp; Interactive Web Engineering</title>
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1120" y2="352" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1120" y2="284" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B0D10"/>
       <stop offset="100%" stop-color="#11151B"/>
     </linearGradient>
     <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#2A303A" fill-opacity="0.65"/>
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#2A303A" fill-opacity="0.6"/>
     </pattern>
     <clipPath id="heroClip">
-      <rect x="1" y="1" width="1118" height="350" rx="14"/>
+      <rect x="1" y="1" width="1118" height="282" rx="14"/>
     </clipPath>
-    <path id="edge1" d="M 98 92 C 138 92, 140 48, 174 48"/>
-    <path id="edge2" d="M 98 92 C 138 92, 140 130, 174 130"/>
-    <path id="edge3" d="M 250 48 C 288 48, 290 90, 326 90"/>
-    <path id="edge4" d="M 258 130 C 292 130, 294 90, 326 90"/>
   </defs>
   <style>
-    .title {{ font-family: {SANS}; font-size: 50px; font-weight: 700; letter-spacing: -1.4px; fill: {INK}; }}
-    .sub {{ font-family: {SANS}; font-size: 16px; font-weight: 400; fill: {INK_SUB}; }}
-    .pill-txt {{ font-family: {MONO}; font-size: 10.5px; font-weight: 600; letter-spacing: 0.9px; fill: {INK_SUB}; }}
-    .chip-txt {{ font-family: {MONO}; font-size: 11.5px; font-weight: 500; fill: {INK_SUB}; }}
-    .role {{ font-family: {MONO}; font-size: 13.5px; font-weight: 600; letter-spacing: 0.4px; fill: {INK}; opacity: 0; }}
+    .title {{ font-family: {SANS}; font-size: 48px; font-weight: 700; letter-spacing: -1.4px; fill: {INK}; }}
+    .sub {{ font-family: {SANS}; font-size: 15.5px; font-weight: 400; fill: {INK_SUB}; }}
+    .pill-txt {{ font-family: {MONO}; font-size: 10px; font-weight: 600; letter-spacing: 0.9px; fill: {INK_SUB}; }}
+    .chip-txt {{ font-family: {MONO}; font-size: 11px; font-weight: 500; fill: {INK_SUB}; }}
+    .role {{ font-family: {MONO}; font-size: 13px; font-weight: 600; letter-spacing: 0.4px; fill: {INK}; opacity: 0; }}
     .term-head {{ font-family: {MONO}; font-size: 10.5px; fill: {INK_MUTE}; }}
     .term-line {{ font-family: {MONO}; font-size: 11.5px; fill: {INK_SUB}; }}
     .term-hi {{ fill: {INK}; font-weight: 600; }}
     .term-dim {{ fill: {INK_MUTE}; }}
     .term-acc {{ fill: {ACCENT}; font-weight: 600; }}
-    .node-lbl {{ font-family: {MONO}; font-size: 9.5px; font-weight: 600; letter-spacing: 0.7px; fill: {INK}; }}
 
     @keyframes softPulse {{
       0%, 100% {{ opacity: 1; }}
@@ -185,140 +180,65 @@ def build_hero(stats: dict) -> str:
       50%, 100% {{ opacity: 0; }}
     }}
     .cursor {{ animation: blink 1.1s steps(1) infinite; }}
-
-    @keyframes nodeBeat {{
-      0%, 100% {{ stroke: #2A313C; }}
-      50% {{ stroke: #5A6474; }}
-    }}
-    .nbeat1 {{ animation: nodeBeat 4s ease-in-out infinite 0s; }}
-    .nbeat2 {{ animation: nodeBeat 4s ease-in-out infinite -1s; }}
-    .nbeat3 {{ animation: nodeBeat 4s ease-in-out infinite -2s; }}
-    .nbeat4 {{ animation: nodeBeat 4s ease-in-out infinite -3s; }}
   </style>
 
   <g clip-path="url(#heroClip)">
-    <rect x="0" y="0" width="1120" height="352" fill="url(#bgGrad)"/>
-    <rect x="0" y="0" width="1120" height="352" fill="url(#dotGrid)"/>
+    <rect x="0" y="0" width="1120" height="284" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1120" height="284" fill="url(#dotGrid)"/>
 
-    <!-- Subtle architectural drafting lines -->
-    <line x1="0" y1="316" x2="1120" y2="316" stroke="#1B2028" stroke-width="1"/>
-    <line x1="604" y1="0" x2="604" y2="352" stroke="#1B2028" stroke-width="1"/>
+    <!-- Architectural hairline rules -->
+    <line x1="0" y1="248" x2="1120" y2="248" stroke="#1B2028" stroke-width="1"/>
+    <line x1="636" y1="0" x2="636" y2="248" stroke="#1B2028" stroke-width="1"/>
 
-    <!-- LEFT COLUMN: Clean Editorial Identity -->
-    <g transform="translate(46, 38)">
-      <rect x="0" y="0" width="322" height="26" rx="13" fill="#14181F" stroke="{BORDER}" stroke-width="1"/>
-      <circle cx="15" cy="13" r="3.5" fill="{ACCENT}" class="beacon"/>
-      <text x="27" y="16.5" class="pill-txt">OPEN TO INTERNSHIPS &amp; COLLABORATION</text>
+    <!-- LEFT COLUMN: Identity -->
+    <g transform="translate(44, 30)">
+      <rect x="0" y="0" width="314" height="25" rx="12.5" fill="#14181F" stroke="{BORDER}" stroke-width="1"/>
+      <circle cx="15" cy="12.5" r="3.2" fill="{ACCENT}" class="beacon"/>
+      <text x="27" y="16" class="pill-txt">OPEN TO INTERNSHIPS &amp; COLLABORATION</text>
     </g>
 
-    <text x="46" y="128" class="title">Dhyanesh S</text>
+    <text x="44" y="114" class="title">Dhyanesh S</text>
 
     <!-- Cycling Role Strip -->
-    <g transform="translate(46, 148)">
-      <rect x="0" y="0" width="440" height="34" rx="7" fill="#13171E" stroke="{BORDER}" stroke-width="1"/>
-      <text x="14" y="21.5" font-family="{MONO}" font-size="12.5" font-weight="700" fill="{ACCENT}">/</text>
-      <text x="30" y="21.5" class="role r1">SYSTEMS &amp; CAUSAL STORAGE ARCHITECT</text>
-      <text x="30" y="21.5" class="role r2">CODE INTELLIGENCE &amp; AST TOOLING</text>
-      <text x="30" y="21.5" class="role r3">FULL-STACK &amp; BROWSER DESKTOP OS</text>
-      <text x="30" y="21.5" class="role r4">DATA PIPELINES &amp; WORKFLOW AUTOMATION</text>
-      <rect x="421" y="9" width="6" height="16" rx="1" fill="{ACCENT}" class="cursor"/>
+    <g transform="translate(44, 132)">
+      <rect x="0" y="0" width="436" height="32" rx="7" fill="#13171E" stroke="{BORDER}" stroke-width="1"/>
+      <text x="14" y="20.5" font-family="{MONO}" font-size="12" font-weight="700" fill="{ACCENT}">/</text>
+      <text x="29" y="20.5" class="role r1">SYSTEMS &amp; CAUSAL STORAGE ARCHITECT</text>
+      <text x="29" y="20.5" class="role r2">CODE INTELLIGENCE &amp; AST TOOLING</text>
+      <text x="29" y="20.5" class="role r3">FULL-STACK &amp; BROWSER DESKTOP OS</text>
+      <text x="29" y="20.5" class="role r4">DATA PIPELINES &amp; WORKFLOW AUTOMATION</text>
+      <rect x="417" y="8" width="6" height="16" rx="1" fill="{ACCENT}" class="cursor"/>
     </g>
 
-    <text x="46" y="216" class="sub">Engineering storage engines, static code-intelligence graphs,</text>
-    <text x="46" y="239" class="sub">and high-framerate interactive developer tools from scratch.</text>
+    <text x="44" y="194" class="sub">Engineering storage engines, static code-intelligence graphs,</text>
+    <text x="44" y="216" class="sub">and high-framerate interactive developer tools from scratch.</text>
 
-    <!-- Metadata Chips (monochrome, balanced) -->
-    <g transform="translate(46, 268)">
-      <rect x="0" y="0" width="166" height="30" rx="6" fill="#13171E" stroke="{BORDER}" stroke-width="1"/>
-      <text x="14" y="19" class="chip-txt">CS · VIT Vellore</text>
+    <!-- RIGHT COLUMN: Minimal Monochrome Console (No Diagram) -->
+    <g transform="translate(664, 30)">
+      <rect x="0" y="0" width="416" height="190" rx="10" fill="#0D1015" stroke="{BORDER}" stroke-width="1.2"/>
+      <line x1="0" y1="30" x2="416" y2="30" stroke="{BORDER}" stroke-width="1"/>
+      <circle cx="16" cy="15" r="3.2" fill="#2E3540"/>
+      <circle cx="28" cy="15" r="3.2" fill="#2E3540"/>
+      <circle cx="40" cy="15" r="3.2" fill="#2E3540"/>
+      <text x="208" y="18.5" text-anchor="middle" class="term-head">dhyanesh — profile</text>
+      <circle cx="398" cy="15" r="2.8" fill="{ACCENT}" class="beacon"/>
 
-      <rect x="176" y="0" width="222" height="30" rx="6" fill="#13171E" stroke="{BORDER}" stroke-width="1"/>
-      <text x="190" y="19" class="chip-txt">MAA Business Solutions</text>
-
-      <rect x="408" y="0" width="136" height="30" rx="6" fill="#13171E" stroke="{BORDER}" stroke-width="1"/>
-      <text x="422" y="19" class="chip-txt">{public_repos} Public Repos</text>
-    </g>
-
-    <!-- RIGHT COLUMN: Minimal System Topology & Console -->
-    <g transform="translate(632, 26)">
-      <rect x="0" y="0" width="446" height="278" rx="10" fill="#0D1015" stroke="{BORDER}" stroke-width="1.2"/>
-      <!-- Clean monochrome window header -->
-      <line x1="0" y1="30" x2="446" y2="30" stroke="{BORDER}" stroke-width="1"/>
-      <circle cx="16" cy="15" r="3.5" fill="#2E3540"/>
-      <circle cx="29" cy="15" r="3.5" fill="#2E3540"/>
-      <circle cx="42" cy="15" r="3.5" fill="#2E3540"/>
-      <text x="223" y="18.5" text-anchor="middle" class="term-head">dhyanesh — architecture map</text>
-      <circle cx="428" cy="15" r="3" fill="{ACCENT}" class="beacon"/>
-
-      <!-- Upper Topology Graph -->
-      <g transform="translate(8, 34)">
-        <rect x="6" y="4" width="418" height="142" rx="7" fill="#0A0C10" stroke="#1C212A" stroke-width="1"/>
-        <line x1="6" y1="52" x2="424" y2="52" stroke="#161B22" stroke-width="1" stroke-dasharray="2 4"/>
-        <line x1="6" y1="100" x2="424" y2="100" stroke="#161B22" stroke-width="1" stroke-dasharray="2 4"/>
-
-        <!-- Connecting Hairline Pipes -->
-        <use href="#edge1" stroke="#343C48" stroke-width="1.5" fill="none"/>
-        <use href="#edge2" stroke="#343C48" stroke-width="1.5" fill="none"/>
-        <use href="#edge3" stroke="#343C48" stroke-width="1.5" fill="none"/>
-        <use href="#edge4" stroke="#343C48" stroke-width="1.5" fill="none"/>
-
-        <!-- Crisp Animated Signal Pulses (Monochrome + Sand) -->
-        <circle r="3" fill="{INK}">
-          <animateMotion dur="2.8s" repeatCount="indefinite" begin="-0.5s"><mpath href="#edge1"/></animateMotion>
-        </circle>
-        <circle r="2.8" fill="{INK_SUB}">
-          <animateMotion dur="3.2s" repeatCount="indefinite" begin="-1.3s"><mpath href="#edge2"/></animateMotion>
-        </circle>
-        <circle r="3" fill="{ACCENT}">
-          <animateMotion dur="2.6s" repeatCount="indefinite" begin="-0.9s"><mpath href="#edge3"/></animateMotion>
-        </circle>
-        <circle r="2.8" fill="{INK}">
-          <animateMotion dur="3.0s" repeatCount="indefinite" begin="-1.8s"><mpath href="#edge4"/></animateMotion>
-        </circle>
-
-        <!-- Nodes -->
-        <g transform="translate(26, 74)">
-          <rect x="0" y="0" width="72" height="36" rx="6" fill="#13171E" stroke="#323945" stroke-width="1.2" class="nbeat1"/>
-          <circle cx="13" cy="18" r="2.5" fill="{ACCENT}"/>
-          <text x="23" y="21.5" class="node-lbl">AXIOM</text>
-        </g>
-
-        <g transform="translate(174, 30)">
-          <rect x="0" y="0" width="76" height="36" rx="6" fill="#13171E" stroke="#323945" stroke-width="1.2" class="nbeat2"/>
-          <circle cx="13" cy="18" r="2.5" fill="{INK}"/>
-          <text x="23" y="21.5" class="node-lbl">NOUS</text>
-        </g>
-
-        <g transform="translate(174, 112)">
-          <rect x="0" y="0" width="84" height="36" rx="6" fill="#13171E" stroke="#323945" stroke-width="1.2" class="nbeat3"/>
-          <circle cx="13" cy="18" r="2.5" fill="{INK_SUB}"/>
-          <text x="23" y="21.5" class="node-lbl">VAULTIX</text>
-        </g>
-
-        <g transform="translate(326, 72)">
-          <rect x="0" y="0" width="84" height="36" rx="6" fill="#13171E" stroke="#323945" stroke-width="1.2" class="nbeat4"/>
-          <circle cx="13" cy="18" r="2.5" fill="{ACCENT}"/>
-          <text x="23" y="21.5" class="node-lbl">WEB OS</text>
-        </g>
-
-        <text x="16" y="21" font-family="{MONO}" font-size="9" fill="{INK_MUTE}" letter-spacing="0.9">SYSTEMS TOPOLOGY</text>
-      </g>
-
-      <!-- Lower Terminal Lines -->
-      <g transform="translate(18, 202)">
-        <text x="0" y="0" class="term-line"><tspan class="term-acc">$</tspan> <tspan class="term-hi">status</tspan> <tspan class="term-dim">--summary</tspan></text>
-        <text x="0" y="20" class="term-line"><tspan class="term-dim">stack   </tspan><tspan class="term-hi">Rust · Python · TypeScript · React 19</tspan></text>
-        <text x="0" y="40" class="term-line"><tspan class="term-dim">focus   </tspan>Storage Engines · AST Analysis · 3D Engines</text>
-        <text x="0" y="60" class="term-line"><tspan class="term-dim">output  </tspan><tspan class="term-acc">{total_contribs}</tspan> contributions/yr · <tspan class="term-hi">active</tspan> <tspan fill="{ACCENT}" class="cursor">_</tspan></text>
+      <g transform="translate(20, 56)">
+        <text x="0" y="0" class="term-line"><tspan class="term-acc">$</tspan> <tspan class="term-hi">whoami</tspan> <tspan class="term-dim">--summary</tspan></text>
+        <text x="0" y="24" class="term-line"><tspan class="term-dim">school  </tspan><tspan class="term-hi">CS · VIT Vellore</tspan></text>
+        <text x="0" y="46" class="term-line"><tspan class="term-dim">work    </tspan>MAA Business Solutions</text>
+        <text x="0" y="68" class="term-line"><tspan class="term-dim">stack   </tspan><tspan class="term-hi">Rust · Python · TypeScript · React 19</tspan></text>
+        <text x="0" y="90" class="term-line"><tspan class="term-dim">focus   </tspan>Storage Engines · AST Graphs · Web OS</text>
+        <text x="0" y="114" class="term-line"><tspan class="term-dim">output  </tspan><tspan class="term-acc">{total_contribs}</tspan> contribs/yr · <tspan class="term-hi">{public_repos}</tspan> public repos <tspan fill="{ACCENT}" class="cursor">_</tspan></text>
       </g>
     </g>
 
     <!-- Bottom hairline bar metadata -->
-    <text x="46" y="338" font-family="{MONO}" font-size="10" fill="{INK_MUTE}" letter-spacing="0.8">GITHUB.COM/DHYANESH2603</text>
-    <text x="1078" y="338" text-anchor="end" font-family="{MONO}" font-size="10" fill="{INK_MUTE}" letter-spacing="0.8">UTC+5:30 · BUILDING FROM FIRST PRINCIPLES</text>
+    <text x="44" y="269" font-family="{MONO}" font-size="10" fill="{INK_MUTE}" letter-spacing="0.8">GITHUB.COM/DHYANESH2603</text>
+    <text x="1080" y="269" text-anchor="end" font-family="{MONO}" font-size="10" fill="{INK_MUTE}" letter-spacing="0.8">UTC+5:30 · BUILDING FROM FIRST PRINCIPLES</text>
   </g>
 
-  <rect x="1" y="1" width="1118" height="350" rx="14" stroke="{BORDER}" stroke-width="1.2" fill="none"/>
+  <rect x="1" y="1" width="1118" height="282" rx="14" stroke="{BORDER}" stroke-width="1.2" fill="none"/>
 </svg>"""
 
 
