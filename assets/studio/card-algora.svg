@@ -1,68 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="548" height="244" viewBox="0 0 548 244" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="240" viewBox="0 0 548 240" fill="none">
   <title>Algora — LIVE 3D ENGINE</title>
   <defs>
-    <linearGradient id="topGlow" x1="0" y1="0" x2="548" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.85"/>
-      <stop offset="55%" stop-color="#34D399" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="spot" cx="0.78" cy="0.45" r="0.52">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="cardClip"><rect x="1" y="1" width="546" height="242" rx="16"/></clipPath>
+    <clipPath id="cardClip"><rect x="1" y="1" width="546" height="238" rx="12"/></clipPath>
     
   </defs>
   <style>
-    .ctitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 25px; font-weight: 800; letter-spacing: -0.5px; fill: #F0F6FC; }
-    .cdesc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #9BA6B4; }
-    .ctag { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.9px; fill: #34D399; }
-    .ccta { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; fill: #34D399; }
+    .ctitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -0.5px; fill: #F3F5F7; }
+    .cdesc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #9AA3B0; }
+    .ctag { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 9.5px; font-weight: 600; letter-spacing: 0.9px; fill: #9AA3B0; }
+    .ccta { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 0.6px; fill: #D4B483; }
     
     @keyframes scanBar { 0% { transform: translateX(0px); } 100% { transform: translateX(154px); } }
-    .sbar { animation: scanBar 2.8s steps(8) infinite; }
+    .sbar { animation: scanBar 3.0s steps(8) infinite; }
     
   </style>
   <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="548" height="244" fill="#0C1017"/>
-    <rect x="0" y="0" width="548" height="244" fill="url(#spot)"/>
-    <rect x="0" y="0" width="548" height="2.5" fill="url(#topGlow)"/>
+    <rect x="0" y="0" width="548" height="240" fill="#101318"/>
 
-    <!-- Left Info Column -->
+    <!-- Left Editorial Info -->
     <g>
-      <rect x="24" y="24" width="121" height="22" rx="11" fill="#131922" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
-      <circle cx="36" cy="35" r="3" fill="#34D399"/>
-      <text x="45" y="38.5" class="ctag">LIVE 3D ENGINE</text>
+      <circle cx="28" cy="34" r="3" fill="#D4B483"/>
+      <text x="38" y="37.5" class="ctag">LIVE 3D ENGINE</text>
 
-      <text x="24" y="84" class="ctitle">Algora</text>
-      <text x="24" y="114" class="cdesc">Interactive visualizer for 57 CS algorithms</text>
-      <text x="24" y="135" class="cdesc">with 60fps SVG, Three.js &amp; 5-lang sync.</text>
+      <text x="24" y="80" class="ctitle">Algora</text>
+      <text x="24" y="110" class="cdesc">Interactive visualizer for 57 CS algorithms</text>
+      <text x="24" y="131" class="cdesc">with 60fps SVG, Three.js &amp; 5-lang sync.</text>
 
-      <rect x="24" y="160" width="90" height="23" rx="6" fill="#141B25" stroke="#263142" stroke-width="1"/><text x="69.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#C9D1D9">TypeScript</text><rect x="121" y="160" width="76" height="23" rx="6" fill="#141B25" stroke="#263142" stroke-width="1"/><text x="158.8" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#C9D1D9">Three.js</text><rect x="204" y="160" width="83" height="23" rx="6" fill="#141B25" stroke="#263142" stroke-width="1"/><text x="245.0" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#C9D1D9">60fps SVG</text>
+      <rect x="24" y="156" width="88" height="22" rx="5" fill="#151920" stroke="#22272F" stroke-width="1"/><text x="68.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#9AA3B0">TypeScript</text><rect x="119" y="156" width="74" height="22" rx="5" fill="#151920" stroke="#22272F" stroke-width="1"/><text x="156.0" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#9AA3B0">Three.js</text><rect x="200" y="156" width="81" height="22" rx="5" fill="#151920" stroke="#22272F" stroke-width="1"/><text x="240.5" y="170.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#9AA3B0">60fps SVG</text>
 
-      <text x="24" y="216" class="ccta">LAUNCH VISUALIZER ↗</text>
+      <text x="24" y="212" class="ccta">LAUNCH VISUALIZER ↗</text>
     </g>
 
-    <!-- Right Animated Visual Micro-Simulation Stage -->
-    <g transform="translate(304, 24)">
-      <rect x="0" y="0" width="220" height="196" rx="12" fill="#080B10" stroke="#1E2734" stroke-width="1.2"/>
+    <!-- Right Architectural Animation Stage -->
+    <g transform="translate(304, 22)">
+      <rect x="0" y="0" width="220" height="196" rx="9" fill="#0C0F13" stroke="#1E232B" stroke-width="1"/>
       
-      <text x="14" y="22" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9" fill="#6E7681" letter-spacing="0.8">57 ALGORITHMS · 2D + 3D</text>
-      <!-- Subtle horizontal chart grid -->
-      <line x1="14" y1="54" x2="206" y2="54" stroke="#18222C" stroke-width="1"/>
-      <line x1="14" y1="88" x2="206" y2="88" stroke="#18222C" stroke-width="1"/>
-      <line x1="14" y1="122" x2="206" y2="122" stroke="#18222C" stroke-width="1"/>
-      <line x1="14" y1="154" x2="206" y2="154" stroke="#24313D" stroke-width="1"/>
+      <text x="14" y="22" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#636C79" letter-spacing="0.9">57 ALGORITHMS · 2D + 3D</text>
+      <line x1="14" y1="54" x2="206" y2="54" stroke="#181C23" stroke-width="1"/>
+      <line x1="14" y1="88" x2="206" y2="88" stroke="#181C23" stroke-width="1"/>
+      <line x1="14" y1="122" x2="206" y2="122" stroke="#181C23" stroke-width="1"/>
+      <line x1="14" y1="154" x2="206" y2="154" stroke="#282F3A" stroke-width="1"/>
 
-      <!-- Active sweep highlight -->
-      <rect x="20" y="42" width="18" height="112" rx="3" fill="#34D399" fill-opacity="0.14" class="sbar"/>
+      <rect x="20" y="42" width="18" height="112" rx="2.5" fill="#F3F5F7" fill-opacity="0.06" class="sbar"/>
+      <rect x="22" y="112" width="14" height="42" rx="2.5" fill="#464F5D"><animate attributeName="height" values="42;84;42" dur="2.6s" repeatCount="indefinite"/><animate attributeName="y" values="112;70;112" dur="2.6s" repeatCount="indefinite"/></rect><rect x="44" y="64" width="14" height="90" rx="2.5" fill="#6E7887"><animate attributeName="height" values="90;34;90" dur="2.2s" repeatCount="indefinite"/><animate attributeName="y" values="64;120;64" dur="2.2s" repeatCount="indefinite"/></rect><rect x="66" y="90" width="14" height="64" rx="2.5" fill="#9AA3B0"><animate attributeName="height" values="64;98;64" dur="2.9s" repeatCount="indefinite"/><animate attributeName="y" values="90;56;90" dur="2.9s" repeatCount="indefinite"/></rect><rect x="88" y="124" width="14" height="30" rx="2.5" fill="#464F5D"><animate attributeName="height" values="30;74;30" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="124;80;124" dur="2.4s" repeatCount="indefinite"/></rect><rect x="110" y="70" width="14" height="84" rx="2.5" fill="#D4B483"><animate attributeName="height" values="84;48;84" dur="2.7s" repeatCount="indefinite"/><animate attributeName="y" values="70;106;70" dur="2.7s" repeatCount="indefinite"/></rect><rect x="132" y="96" width="14" height="58" rx="2.5" fill="#B8C0CC"><animate attributeName="height" values="58;94;58" dur="2.3s" repeatCount="indefinite"/><animate attributeName="y" values="96;60;96" dur="2.3s" repeatCount="indefinite"/></rect><rect x="154" y="62" width="14" height="92" rx="2.5" fill="#E5E9F0"><animate attributeName="height" values="92;38;92" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="62;116;62" dur="2.8s" repeatCount="indefinite"/></rect><rect x="176" y="114" width="14" height="40" rx="2.5" fill="#6E7887"><animate attributeName="height" values="40;80;40" dur="2.5s" repeatCount="indefinite"/><animate attributeName="y" values="114;74;114" dur="2.5s" repeatCount="indefinite"/></rect>
 
-      <!-- Animated Sorting Bars (SMIL) -->
-      <rect x="22" y="112" width="14" height="42" rx="3" fill="#2DD4BF"><animate attributeName="height" values="42;86;42" dur="2.6s" repeatCount="indefinite"/><animate attributeName="y" values="112;68;112" dur="2.6s" repeatCount="indefinite"/></rect><rect x="44" y="62" width="14" height="92" rx="3" fill="#34D399"><animate attributeName="height" values="92;34;92" dur="2.2s" repeatCount="indefinite"/><animate attributeName="y" values="62;120;62" dur="2.2s" repeatCount="indefinite"/></rect><rect x="66" y="90" width="14" height="64" rx="3" fill="#38BDF8"><animate attributeName="height" values="64;100;64" dur="2.9s" repeatCount="indefinite"/><animate attributeName="y" values="90;54;90" dur="2.9s" repeatCount="indefinite"/></rect><rect x="88" y="124" width="14" height="30" rx="3" fill="#34D399"><animate attributeName="height" values="30;76;30" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="124;78;124" dur="2.4s" repeatCount="indefinite"/></rect><rect x="110" y="70" width="14" height="84" rx="3" fill="#10B981"><animate attributeName="height" values="84;46;84" dur="2.7s" repeatCount="indefinite"/><animate attributeName="y" values="70;108;70" dur="2.7s" repeatCount="indefinite"/></rect><rect x="132" y="96" width="14" height="58" rx="3" fill="#38BDF8"><animate attributeName="height" values="58;96;58" dur="2.3s" repeatCount="indefinite"/><animate attributeName="y" values="96;58;96" dur="2.3s" repeatCount="indefinite"/></rect><rect x="154" y="60" width="14" height="94" rx="3" fill="#34D399"><animate attributeName="height" values="94;38;94" dur="2.8s" repeatCount="indefinite"/><animate attributeName="y" values="60;116;60" dur="2.8s" repeatCount="indefinite"/></rect><rect x="176" y="114" width="14" height="40" rx="3" fill="#6EE7B7"><animate attributeName="height" values="40;82;40" dur="2.5s" repeatCount="indefinite"/><animate attributeName="y" values="114;72;114" dur="2.5s" repeatCount="indefinite"/></rect>
-
-      <text x="14" y="182" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9" fill="#34D399">● algora-engine.vercel.app</text>
+      <text x="14" y="182" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#D4B483">algora-engine.vercel.app</text>
     
     </g>
   </g>
-  <rect x="1" y="1" width="546" height="242" rx="16" stroke="#222B38" stroke-width="1.2" fill="none"/>
+  <rect x="1" y="1" width="546" height="238" rx="12" stroke="#22272F" stroke-width="1.1" fill="none"/>
 </svg>
