@@ -86,13 +86,12 @@
       <text x="208" y="18.5" text-anchor="middle" class="term-head">dhyanesh — profile</text>
       <circle cx="398" cy="15" r="2.8" fill="#D4B483" class="beacon"/>
 
-      <g transform="translate(20, 56)">
+      <g transform="translate(20, 58)">
         <text x="0" y="0" class="term-line"><tspan class="term-acc">$</tspan> <tspan class="term-hi">whoami</tspan> <tspan class="term-dim">--summary</tspan></text>
-        <text x="0" y="24" class="term-line"><tspan class="term-dim">school  </tspan><tspan class="term-hi">CS · VIT Vellore</tspan></text>
-        <text x="0" y="46" class="term-line"><tspan class="term-dim">work    </tspan>MAA Business Solutions</text>
-        <text x="0" y="68" class="term-line"><tspan class="term-dim">stack   </tspan><tspan class="term-hi">Rust · Python · TypeScript · React 19</tspan></text>
-        <text x="0" y="90" class="term-line"><tspan class="term-dim">focus   </tspan>Storage Engines · AST Graphs · Web OS</text>
-        <text x="0" y="114" class="term-line"><tspan class="term-dim">output  </tspan><tspan class="term-acc">685</tspan> contribs/yr · <tspan class="term-hi">12</tspan> public repos <tspan fill="#D4B483" class="cursor">_</tspan></text>
+        <text x="0" y="28" class="term-line"><tspan class="term-dim">school  </tspan><tspan class="term-hi">CS · VIT Vellore</tspan></text>
+        <text x="0" y="54" class="term-line"><tspan class="term-dim">stack   </tspan><tspan class="term-hi">Rust · Python · TypeScript · React 19</tspan></text>
+        <text x="0" y="80" class="term-line"><tspan class="term-dim">focus   </tspan>Storage Engines · AST Graphs · Web OS</text>
+        <text x="0" y="106" class="term-line"><tspan class="term-dim">output  </tspan><tspan class="term-acc">685</tspan> contribs/yr · <tspan class="term-hi">12</tspan> public repos <tspan fill="#D4B483" class="cursor">_</tspan></text>
       </g>
     </g>
 

@@ -332,13 +332,12 @@ def build_hero(stats: dict, t: dict[str, str]) -> str:
       <text x="208" y="18.5" text-anchor="middle" class="term-head">dhyanesh — profile</text>
       <circle cx="398" cy="15" r="2.8" fill="{t['accent']}" class="beacon"/>
 
-      <g transform="translate(20, 56)">
+      <g transform="translate(20, 58)">
         <text x="0" y="0" class="term-line"><tspan class="term-acc">$</tspan> <tspan class="term-hi">whoami</tspan> <tspan class="term-dim">--summary</tspan></text>
-        <text x="0" y="24" class="term-line"><tspan class="term-dim">school  </tspan><tspan class="term-hi">CS · VIT Vellore</tspan></text>
-        <text x="0" y="46" class="term-line"><tspan class="term-dim">work    </tspan>MAA Business Solutions</text>
-        <text x="0" y="68" class="term-line"><tspan class="term-dim">stack   </tspan><tspan class="term-hi">Rust · Python · TypeScript · React 19</tspan></text>
-        <text x="0" y="90" class="term-line"><tspan class="term-dim">focus   </tspan>Storage Engines · AST Graphs · Web OS</text>
-        <text x="0" y="114" class="term-line"><tspan class="term-dim">output  </tspan><tspan class="term-acc">{total_contribs}</tspan> contribs/yr · <tspan class="term-hi">{public_repos}</tspan> public repos <tspan fill="{t['accent']}" class="cursor">_</tspan></text>
+        <text x="0" y="28" class="term-line"><tspan class="term-dim">school  </tspan><tspan class="term-hi">CS · VIT Vellore</tspan></text>
+        <text x="0" y="54" class="term-line"><tspan class="term-dim">stack   </tspan><tspan class="term-hi">Rust · Python · TypeScript · React 19</tspan></text>
+        <text x="0" y="80" class="term-line"><tspan class="term-dim">focus   </tspan>Storage Engines · AST Graphs · Web OS</text>
+        <text x="0" y="106" class="term-line"><tspan class="term-dim">output  </tspan><tspan class="term-acc">{total_contribs}</tspan> contribs/yr · <tspan class="term-hi">{public_repos}</tspan> public repos <tspan fill="{t['accent']}" class="cursor">_</tspan></text>
       </g>
     </g>
 
@@ -804,8 +803,8 @@ def build_pillars(t: dict[str, str]) -> str:
     <text x="24" y="34" class="num">02 / TOOLING</text>
     <text x="24" y="64" class="hdr">Code Intelligence &amp; Automation</text>
     <text x="24" y="92" class="body">Tree-sitter AST parsing, dependency graphs,</text>
-    <text x="24" y="112" class="body">and production data pipelines at MAA.</text>
-    <text x="24" y="140" font-family="{MONO}" font-size="10.5" fill="{t['ink_mute']}">Nous · Data Pipelines · AST</text>
+    <text x="24" y="112" class="body">and automated static analysis workflows.</text>
+    <text x="24" y="140" font-family="{MONO}" font-size="10.5" fill="{t['ink_mute']}">Nous · Static Analysis · AST</text>
   </g>
 
   <g transform="translate(760, 0)">
