@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="36" viewBox="0 0 1120 36" fill="none">
+  <title>ENGINEERING FOCUS</title>
+  <rect x="0" y="9" width="32" height="18" rx="5" fill="#121822" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="16" y="21.5" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10" font-weight="700" fill="#F59E0B">02</text>
+  <text x="44" y="22.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="#E6EDF3">ENGINEERING FOCUS</text>
+  <line x1="220" y1="18" x2="881" y2="18" stroke="#222B38" stroke-width="1.2"/>
+  <text x="1120" y="22" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="0.6" fill="#7D8590">SYSTEMS · TOOLING · INTERACTIVE</text>
+</svg>

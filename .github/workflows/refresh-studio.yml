@@ -1,0 +1,38 @@
+name: Refresh Profile Studio Telemetry
+
+on:
+  schedule:
+    - cron: "0 2 * * *" # Runs daily at 02:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-studio:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate live telemetry & contribution snake SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/build_studio.py --telemetry-only
+
+      - name: Commit updated studio telemetry
+        run: |
+          git config user.name "Dhyanesh2603"
+          git config user.email "dhyanesh263@gmail.com"
+          if [ -n "$(git status --porcelain assets/studio)" ]; then
+            git add assets/studio/hero.svg assets/studio/telemetry.svg assets/studio/contrib-snake.svg
+            git commit -m "chore(studio): refresh live GitHub telemetry & snake"
+            git push
+          else
+            echo "No telemetry changes to commit."
+          fi

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="548" height="244" viewBox="0 0 548 244" fill="none">
+  <title>Vaultix — CLOUD STORAGE</title>
+  <defs>
+    <linearGradient id="topGlow" x1="0" y1="0" x2="548" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#60A5FA" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.78" cy="0.45" r="0.52">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip"><rect x="1" y="1" width="546" height="242" rx="16"/></clipPath>
+    
+    <path id="vIn1" d="M 58 54 C 76 54, 78 96, 86 96"/>
+    <path id="vIn2" d="M 58 136 C 76 136, 78 96, 86 96"/>
+    <path id="vOut" d="M 134 96 L 158 96"/>
+    
+  </defs>
+  <style>
+    .ctitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 25px; font-weight: 800; letter-spacing: -0.5px; fill: #F0F6FC; }
+    .cdesc { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Helvetica, Arial, sans-serif; font-size: 13.5px; fill: #9BA6B4; }
+    .ctag { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.9px; fill: #60A5FA; }
+    .ccta { font-family: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.6px; fill: #60A5FA; }
+    
+    @keyframes prismGlow { 0%,100% { fill-opacity: 0.16; } 50% { fill-opacity: 0.42; } }
+    .prism { animation: prismGlow 2.4s ease-in-out infinite; }
+    
+  </style>
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="548" height="244" fill="#0C1017"/>
+    <rect x="0" y="0" width="548" height="244" fill="url(#spot)"/>
+    <rect x="0" y="0" width="548" height="2.5" fill="url(#topGlow)"/>
+
+    <!-- Left Info Column -->
+    <g>
+      <rect x="24" y="24" width="114" height="22" rx="11" fill="#131922" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="36" cy="35" r="3" fill="#60A5FA"/>
+      <text x="45" y="38.5" class="ctag">CLOUD STORAGE</text>
+
+      <text x="24" y="84" class="ctitle">Vaultix</text>
+      <text x="24" y="114" class="cdesc">Content-addressed cloud storage engine</text>
+      <text x="24" y="135" class="cdesc">with SHA-256 dedup &amp; safe rollbacks.</text>
+
+      <rect x="24" y="160" width="61" height="23" rx="6" fill="#141B25" stroke="#263142" stroke-width="1"/><text x="54.6" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#C9D1D9">Python</text><rect x="92" y="160" width="68" height="23" rx="6" fill="#141B25" stroke="#263142" stroke-width="1"/><text x="126.4" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#C9D1D9">SHA-256</text><rect x="168" y="160" width="52" height="23" rx="6" fill="#141B25" stroke="#263142" stroke-width="1"/><text x="193.6" y="175" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="600" fill="#C9D1D9">APIs</text>
+
+      <text x="24" y="216" class="ccta">EXPLORE REPOSITORY ↗</text>
+    </g>
+
+    <!-- Right Animated Visual Micro-Simulation Stage -->
+    <g transform="translate(304, 24)">
+      <rect x="0" y="0" width="220" height="196" rx="12" fill="#080B10" stroke="#1E2734" stroke-width="1.2"/>
+      
+      <text x="14" y="22" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9" fill="#6E7681" letter-spacing="0.8">SHA-256 DEDUPLICATION</text>
+
+      <!-- Duplicate input file tiles -->
+      <rect x="14" y="38" width="44" height="32" rx="6" fill="#131B28" stroke="#60A5FA" stroke-width="1.2"/>
+      <text x="36" y="57" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#BFDBFE">v1.pdf</text>
+
+      <rect x="14" y="120" width="44" height="32" rx="6" fill="#131B28" stroke="#60A5FA" stroke-width="1.2"/>
+      <text x="36" y="139" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" fill="#BFDBFE">copy</text>
+
+      <!-- Flow paths -->
+      <use href="#vIn1" stroke="#60A5FA" stroke-width="1.6" stroke-opacity="0.45" fill="none"/>
+      <use href="#vIn2" stroke="#60A5FA" stroke-width="1.6" stroke-opacity="0.45" fill="none"/>
+      <use href="#vOut" stroke="#34D399" stroke-width="2" stroke-opacity="0.6" fill="none"/>
+
+      <!-- Animated hash packets -->
+      <circle r="3.5" fill="#60A5FA"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-0.6s"><mpath href="#vIn1"/></animateMotion></circle>
+      <circle r="3.5" fill="#60A5FA"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-1.3s"><mpath href="#vIn2"/></animateMotion></circle>
+      <circle r="4" fill="#34D399"><animateMotion dur="1.8s" repeatCount="indefinite" begin="-0.4s"><mpath href="#vOut"/></animateMotion></circle>
+
+      <!-- Central SHA-256 Hash Prism -->
+      <polygon points="108,68 134,96 108,124 82,96" fill="#60A5FA" stroke="#93C5FD" stroke-width="1.6" class="prism"/>
+      <text x="108" y="99" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8" font-weight="700" fill="#EFF6FF">SHA</text>
+
+      <!-- Single Deduplicated Vault Shard -->
+      <rect x="158" y="72" width="48" height="48" rx="9" fill="#0F201B" stroke="#34D399" stroke-width="1.6"/>
+      <text x="182" y="94" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="8.5" font-weight="700" fill="#A7F3D0">1x</text>
+      <text x="182" y="108" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="7.5" fill="#6EE7B7">SHARD</text>
+
+      <text x="14" y="182" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', ui-monospace, Consolas, monospace" font-size="9" fill="#60A5FA">● 0 duplicate bytes stored</text>
+    
+    </g>
+  </g>
+  <rect x="1" y="1" width="546" height="242" rx="16" stroke="#222B38" stroke-width="1.2" fill="none"/>
+</svg>
