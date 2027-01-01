@@ -771,7 +771,7 @@ def build_pillars(t: dict[str, str]) -> str:
   <title>Engineering Focus Pillars — Dhyanesh S</title>
   <style>
     .num {{ font-family: {MONO}; font-size: 10.5px; font-weight: 600; letter-spacing: 1px; fill: {t['accent']}; }}
-    .hdr {{ font-family: {SANS}; font-size: 16.5px; font-weight: 700; fill: {t['ink']}; }}
+    .hdr {{ font-family: {SANS}; font-size: 19px; font-weight: 700; letter-spacing: -0.4px; fill: {t['ink']}; }}
     .body {{ font-family: {SANS}; font-size: 13px; fill: {t['ink_sub']}; }}
     @keyframes spinSlow {{ from {{ transform: rotate(0deg); }} to {{ transform: rotate(360deg); }} }}
     @keyframes pulseOp {{ 0%,100% {{ opacity: 0.45; }} 50% {{ opacity: 1; }} }}
@@ -787,11 +787,11 @@ def build_pillars(t: dict[str, str]) -> str:
       <circle cx="18" cy="18" r="15" stroke="{t['border_hi']}" stroke-width="1.2" stroke-dasharray="5 4" class="rot"/>
       <circle cx="18" cy="18" r="4" fill="{t['ink']}" class="po1"/>
     </g>
-    <text x="24" y="34" class="num">01 / SYSTEMS</text>
-    <text x="24" y="64" class="hdr">Storage &amp; Distributed Backends</text>
-    <text x="24" y="92" class="body">Immutable assertions, SHA-256 CAS</text>
-    <text x="24" y="112" class="body">deduplication, Redis leases &amp; Postgres locks.</text>
-    <text x="24" y="140" font-family="{MONO}" font-size="10.5" fill="{t['ink_mute']}">Axiom · Vaultix · Praxis</text>
+    <text x="24" y="34" class="num">01 / ARCHITECTURE</text>
+    <text x="24" y="65" class="hdr">Distributed Systems</text>
+    <text x="24" y="93" class="body">Designing resilient storage, concurrent</text>
+    <text x="24" y="113" class="body">backends, and fault-tolerant data layers.</text>
+    <text x="24" y="140" font-family="{MONO}" font-size="10.5" fill="{t['ink_mute']}">Concurrency · Storage · Reliability</text>
   </g>
 
   <g transform="translate(380, 0)">
@@ -801,10 +801,10 @@ def build_pillars(t: dict[str, str]) -> str:
       <circle cx="18" cy="18" r="4" fill="{t['accent']}" class="po2"/>
     </g>
     <text x="24" y="34" class="num">02 / TOOLING</text>
-    <text x="24" y="64" class="hdr">Code Intelligence &amp; Automation</text>
-    <text x="24" y="92" class="body">Tree-sitter AST parsing, dependency graphs,</text>
-    <text x="24" y="112" class="body">and automated static analysis workflows.</text>
-    <text x="24" y="140" font-family="{MONO}" font-size="10.5" fill="{t['ink_mute']}">Nous · Static Analysis · AST</text>
+    <text x="24" y="65" class="hdr">Developer Infrastructure</text>
+    <text x="24" y="93" class="body">Building static analyzers, pipelines,</text>
+    <text x="24" y="113" class="body">and tools that multiply engineering speed.</text>
+    <text x="24" y="140" font-family="{MONO}" font-size="10.5" fill="{t['ink_mute']}">Code Intelligence · CLIs · Automation</text>
   </g>
 
   <g transform="translate(760, 0)">
@@ -813,11 +813,11 @@ def build_pillars(t: dict[str, str]) -> str:
       <polygon points="18,2 32,10 32,26 18,34 4,26 4,10" stroke="{t['border_hi']}" stroke-width="1.2" class="rot"/>
       <circle cx="18" cy="18" r="4" fill="{t['ink']}" class="po3"/>
     </g>
-    <text x="24" y="34" class="num">03 / INTERACTIVE</text>
-    <text x="24" y="64" class="hdr">60fps Engines &amp; Web Platforms</text>
-    <text x="24" y="92" class="body">Browser OS interfaces, Three.js algorithm</text>
-    <text x="24" y="112" class="body">visualizers &amp; real-time WebRTC arenas.</text>
-    <text x="24" y="140" font-family="{MONO}" font-size="10.5" fill="{t['ink_mute']}">MyOs · Algora · MockForge</text>
+    <text x="24" y="34" class="num">03 / PRODUCT</text>
+    <text x="24" y="65" class="hdr">Interactive Engineering</text>
+    <text x="24" y="93" class="body">Crafting low-latency interfaces, real-time</text>
+    <text x="24" y="113" class="body">applications, and fluid web graphics.</text>
+    <text x="24" y="140" font-family="{MONO}" font-size="10.5" fill="{t['ink_mute']}">Real-Time · UI Systems · Performance</text>
   </g>
 </svg>"""
 
